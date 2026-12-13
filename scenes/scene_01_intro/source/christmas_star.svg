@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+  <defs>
+    <radialGradient id="core" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="28%" stop-color="#FFF8DF"/>
+      <stop offset="60%" stop-color="#FFD87C" stop-opacity=".92"/>
+      <stop offset="100%" stop-color="#F0A92E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF7D8"/>
+      <stop offset="34%" stop-color="#FFE19A"/>
+      <stop offset="70%" stop-color="#F4C15C"/>
+      <stop offset="100%" stop-color="#D99A31"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE3A0" stop-opacity=".50"/>
+      <stop offset="40%" stop-color="#F5B94E" stop-opacity=".16"/>
+      <stop offset="100%" stop-color="#F5B94E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="body" cx="50%" cy="50%" r="58%">
+      <stop offset="0%" stop-color="#FFFDF2"/>
+      <stop offset="38%" stop-color="#FFEAB4"/>
+      <stop offset="72%" stop-color="#F7C968"/>
+      <stop offset="100%" stop-color="#DE9F36"/>
+    </radialGradient>
+    <linearGradient id="streak" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFD77A" stop-opacity="0"/>
+      <stop offset="42%" stop-color="#FFEBC0" stop-opacity=".55"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity=".95"/>
+      <stop offset="58%" stop-color="#FFEBC0" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#FFD77A" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur8" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="blur20" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="20"/></filter>
+    <filter id="blur46" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="46"/></filter>
+  </defs>
+
+  <circle cx="600" cy="600" r="300" fill="url(#halo)" filter="url(#blur46)" opacity=".62"/>
+  <ellipse cx="600" cy="600" rx="500" ry="7" fill="url(#streak)" filter="url(#blur8)" opacity=".40"/>
+  <path d="M802.23 397.77 Q672.00 600.00 802.23 802.23 Q600.00 672.00 397.77 802.23 Q528.00 600.00 397.77 397.77 Q600.00 528.00 802.23 397.77 Z" fill="url(#gold)" opacity=".22" filter="url(#blur8)"/>
+  <path d="M600.00 132.00 Q673.54 526.46 1068.00 600.00 Q673.54 673.54 600.00 1068.00 Q526.46 673.54 132.00 600.00 Q526.46 526.46 600.00 132.00 Z" fill="url(#gold)" opacity=".22" filter="url(#blur20)"/>
+  <path d="M600.00 132.00 Q673.54 526.46 1068.00 600.00 Q673.54 673.54 600.00 1068.00 Q526.46 673.54 132.00 600.00 Q526.46 526.46 600.00 132.00 Z" fill="url(#body)" stroke="#FFF6D8" stroke-width="2" stroke-opacity=".55"/>
+  <circle cx="600" cy="600" r="76" fill="url(#core)" filter="url(#blur8)"/>
+  <circle cx="600" cy="600" r="27" fill="#FFFFFF"/>
+  <g fill="#FFE6A6" opacity=".62">
+    <path d="M218.00 190.00 Q221.89 208.11 240.00 212.00 Q221.89 215.89 218.00 234.00 Q214.11 215.89 196.00 212.00 Q214.11 208.11 218.00 190.00 Z" opacity="0.35" filter="url(#blur8)"/><path d="M960.00 192.40 Q963.11 206.89 977.60 210.00 Q963.11 213.11 960.00 227.60 Q956.89 213.11 942.40 210.00 Q956.89 206.89 960.00 192.40 Z" opacity="0.5" filter="url(#blur8)"/><path d="M1005.00 853.50 Q1007.92 867.08 1021.50 870.00 Q1007.92 872.92 1005.00 886.50 Q1002.08 872.92 988.50 870.00 Q1002.08 867.08 1005.00 853.50 Z" opacity="0.6499999999999999" filter="url(#blur8)"/><path d="M252.00 890.70 Q254.53 902.47 266.30 905.00 Q254.53 907.53 252.00 919.30 Q249.47 907.53 237.70 905.00 Q249.47 902.47 252.00 890.70 Z" opacity="0.35" filter="url(#blur8)"/><path d="M905.00 992.90 Q907.14 1002.86 917.10 1005.00 Q907.14 1007.14 905.00 1017.10 Q902.86 1007.14 892.90 1005.00 Q902.86 1002.86 905.00 992.90 Z" opacity="0.5" filter="url(#blur8)"/>
+  </g>
+</svg>

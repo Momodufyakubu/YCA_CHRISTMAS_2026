@@ -1,0 +1,36 @@
+{
+  "candidate": "exports/mp4/scene_01_intro_v12_curved_sleigh_candidate.mp4",
+  "file_bytes": 20865145,
+  "streams": [
+    {
+      "type": "video",
+      "codec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "sample_rate": null,
+      "channels": null,
+      "duration": "9.958333"
+    },
+    {
+      "type": "audio",
+      "codec": "aac",
+      "width": null,
+      "height": null,
+      "r_frame_rate": "0/0",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "9.951995"
+    }
+  ],
+  "container_duration_seconds": 9.958333,
+  "full_decode": "passed with Ubuntu FFmpeg -xerror",
+  "audio_pcm_matches_v11": true,
+  "audio_pcm_sha256": "deac9147211a027d8057713ea64c99b028319fafa5354db3d66f3651008da8ae",
+  "v11_audio_pcm_sha256": "deac9147211a027d8057713ea64c99b028319fafa5354db3d66f3651008da8ae",
+  "narration_source_sha256": "0344e63ce16d99fd8cf3528877eea2712e7b4ccc2275f5191014264a1d1e85c0",
+  "direction_review": "Reindeer heads face left along the curved right-to-left flight path; reins connect the sleigh to the trailing reindeer.",
+  "resolution_verified": true,
+  "fps_verified": true,
+  "h264_aac_verified": true
+}

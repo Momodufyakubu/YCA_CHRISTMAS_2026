@@ -1,0 +1,12 @@
+[0:v]trim=start=0.35:duration=1.15,setpts=PTS-STARTPTS,scale=1920:1080,setsar=1,fps=24,eq=contrast=1.03:saturation=0.92:brightness=-0.018,format=yuv420p,settb=AVTB[b0];
+[b0]drawbox=x=0:y=795:w=iw:h=285:color=0x06162ae0:t=fill,drawbox=x=150:y=838:w=1620:h=2:color=0xe3c675@0.95:t=fill,drawtext=fontfile=/usr/share/fonts/truetype/dejavu//mnt/sdcard/YCA_CHRISTMAS_2026/assets/fonts/Montserrat-500.ttf:text=CHRISTMAS 2026 DIGITAL SAFETY:fontcolor=0xf0d58c:fontsize=20:x=160:y=858,drawtext=fontfile=/usr/share/fonts/truetype/dejavu//mnt/sdcard/YCA_CHRISTMAS_2026/assets/fonts/Cinzel-600.ttf:text=AS WE CELEBRATE:fontcolor=white:fontsize=55:borderw=2:bordercolor=0x040d1c:x=158:y=907[b1];
+[1:v]trim=start=1.1:duration=2.65,setpts=PTS-STARTPTS,scale=1920:1080,setsar=1,fps=24,format=yuv420p,settb=AVTB[a0];
+[a0]drawbox=x=0:y=795:w=iw:h=285:color=0x06162ae0:t=fill,drawbox=x=150:y=838:w=1620:h=2:color=0xe3c675@0.95:t=fill,drawtext=fontfile=/usr/share/fonts/truetype/dejavu//mnt/sdcard/YCA_CHRISTMAS_2026/assets/fonts/Montserrat-500.ttf:text=CHRISTMAS 2026 DIGITAL SAFETY:fontcolor=0xf0d58c:fontsize=20:x=160:y=858,drawtext=fontfile=/usr/share/fonts/truetype/dejavu//mnt/sdcard/YCA_CHRISTMAS_2026/assets/fonts/Cinzel-600.ttf:text=SAFETY MATTERS:fontcolor=white:fontsize=55:borderw=2:bordercolor=0x040d1c:x=158:y=907[a1];
+[3:v]scale=96:96,format=rgba,split=2[logo_b][logo_a];
+[b1][logo_b]overlay=x=64:y=44[b2];
+[b2]drawtext=fontfile=/usr/share/fonts/truetype/dejavu//mnt/sdcard/YCA_CHRISTMAS_2026/assets/fonts/Montserrat-500.ttf:text=YAZZ COMMUNICATION ACADEMY:fontcolor=white:fontsize=25:x=207:y=73,drawbox=x=207:y=119:w=516:h=2:color=0xe3c675@0.85:t=fill[bfinal];
+[a1][logo_a]overlay=x=64:y=44[a2];
+[a2]drawtext=fontfile=/usr/share/fonts/truetype/dejavu//mnt/sdcard/YCA_CHRISTMAS_2026/assets/fonts/Montserrat-500.ttf:text=YAZZ COMMUNICATION ACADEMY:fontcolor=white:fontsize=25:x=207:y=73,drawbox=x=207:y=119:w=516:h=2:color=0xe3c675@0.85:t=fill[afinal];
+[bfinal][afinal]xfade=transition=fade:duration=0.25:offset=0.90[vba];
+[2:v]trim=start=3.10:duration=14.0667,setpts=PTS-STARTPTS,scale=1920:1080,setsar=1,fps=24,format=yuv420p,settb=AVTB[existing];
+[vba][existing]xfade=transition=fade:duration=0.45:offset=3.10[outv]

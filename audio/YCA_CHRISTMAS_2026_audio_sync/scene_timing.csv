@@ -1,0 +1,6 @@
+scene_number,scene_id,audio_file,title,start_seconds,end_seconds,duration_seconds
+1,scene_01_intro,sc_01.mp3,The Season of Joy,0.000000,9.952653,9.952653
+2,scene_02_connection,sc_02.mp3,Connecting Hearts,9.952653,23.510204,13.557551
+3,scene_03_cybersecurity,sc_03.mp3,A Gift of Digital Safety,23.510204,40.672653,17.162449
+4,scene_04_new_year,sc_04.mp3,A New Digital Future,40.672653,52.871837,12.199184
+5,scene_05_greetings,sc_05.mp3,Christmas and New Year Greetings,52.871837,68.728164,15.856327

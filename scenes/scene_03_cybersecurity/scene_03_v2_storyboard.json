@@ -1,0 +1,65 @@
+{
+  "scene": "03",
+  "version": "v2",
+  "title": "A Gift of Digital Safety",
+  "duration_source_seconds": 17.162449,
+  "frames": 412,
+  "fps": 24,
+  "picture_duration": 17.166666666666668,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 4.684,
+      "caption": "SAFETY MATTERS",
+      "mode": "safety",
+      "entrance": "The home and connected-device worlds glide into a shared protective field; the gold shield resolves in the center."
+    },
+    {
+      "start": 4.684,
+      "end": 6.202,
+      "caption": "PROTECT YOUR PASSWORDS",
+      "mode": "password",
+      "entrance": "A layered secure-sign-in panel rises into view; the dimensional lock closes and gives one restrained gold pulse."
+    },
+    {
+      "start": 6.202,
+      "end": 7.616,
+      "caption": "THINK BEFORE YOU CLICK",
+      "mode": "click",
+      "entrance": "A message card slides forward; the cursor pauses while a magnifier checks the address."
+    },
+    {
+      "start": 7.616,
+      "end": 9.794,
+      "caption": "KEEP YOUR PERSONAL INFORMATION PRIVATE",
+      "mode": "privacy",
+      "entrance": "Profile details appear behind a glass privacy shield; private fields mask in from left to right."
+    },
+    {
+      "start": 9.794,
+      "end": 12.397,
+      "caption": "NEVER TRUST EVERY MESSAGE OR LINK",
+      "mode": "message",
+      "entrance": "Three message cards arrive at different depths; a scanning lens travels across the sender and link rows."
+    },
+    {
+      "start": 12.397,
+      "end": 17.162449,
+      "caption": "DIGITALLY SKILLED. DIGITALLY RESPONSIBLE.",
+      "mode": "responsible",
+      "entrance": "A dimensional network globe rotates into a stable orbit; learner nodes connect around the central protected shield."
+    }
+  ],
+  "animation_per_beat": {
+    "entrance": "eased independent scale and directional drift with staggered element arrivals",
+    "emphasis": "central light/glow pulse, focus sweep or interaction timed within the beat",
+    "exit": "independent eased drift and fade before the next pause-aligned beat"
+  },
+  "timing_note": "scene changes follow measured silence windows; speech phrase onsets remain editorial and require playback review",
+  "logo": "exact Scene 1 medallion PNG reused unchanged",
+  "audio": "carried from V1 bit-for-bit; visuals only revision"
+}

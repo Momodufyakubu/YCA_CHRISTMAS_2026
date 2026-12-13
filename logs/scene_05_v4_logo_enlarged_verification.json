@@ -1,0 +1,35 @@
+{
+  "candidate": "exports/mp4/scene_05_christmas_new_year_v4_review_candidate.mp4",
+  "file_bytes": 8718422,
+  "streams": [
+    {
+      "type": "video",
+      "codec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "sample_rate": null,
+      "channels": null,
+      "duration": "15.875000"
+    },
+    {
+      "type": "audio",
+      "codec": "aac",
+      "width": null,
+      "height": null,
+      "r_frame_rate": "0/0",
+      "sample_rate": "44100",
+      "channels": 2,
+      "duration": "15.856009"
+    }
+  ],
+  "container_duration_seconds": 15.875,
+  "full_decode": "passed with Ubuntu FFmpeg -xerror",
+  "decoded_pcm_sha256": "5dadf970bdf7f6f08132b9daa8f21bfd930789b146af1d2c2788f106102c815f",
+  "audio_pcm_matches_v3": true,
+  "decoded_pcm_v3_sha256": "5dadf970bdf7f6f08132b9daa8f21bfd930789b146af1d2c2788f106102c815f",
+  "frame_expectation": "381 at 24 fps; picture duration 15.875 seconds",
+  "resolution_verified": true,
+  "fps_verified": true,
+  "h264_aac_verified": true
+}

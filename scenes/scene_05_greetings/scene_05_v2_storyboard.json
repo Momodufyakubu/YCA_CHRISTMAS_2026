@@ -1,0 +1,100 @@
+{
+  "scene": "05",
+  "version": "v2",
+  "title": "Christmas and New Year Greetings",
+  "duration_source_seconds": 15.856327,
+  "frames": 381,
+  "fps": 24,
+  "picture_duration": 15.875,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 2.69825,
+      "mode": "community",
+      "caption": "FROM ALL OF US AT YAZZ COMMUNICATION ACADEMY",
+      "entrance": "A live YCA community picture glides into a raised gold-edged frame; a short warm reveal supports the personal greeting.",
+      "emphasis": "The group receives a gentle camera push and warm highlight; logo remains steady in the corner.",
+      "exit": "The community frame lifts back as festive light fills the stage."
+    },
+    {
+      "start": 2.69825,
+      "end": 5.88916,
+      "mode": "greeting",
+      "caption": "MERRY CHRISTMAS \u2022 A PROSPEROUS NEW YEAR",
+      "entrance": "A deep navy greeting card unfolds between illuminated firs, ornaments and dimensional gifts.",
+      "emphasis": "Merry Christmas resolves first; the New Year line follows with a restrained gold sweep.",
+      "exit": "Baubles sway outward as the greeting plaque eases away."
+    },
+    {
+      "start": 5.88916,
+      "end": 7.32467,
+      "mode": "inspired",
+      "caption": "STAY INSPIRED",
+      "entrance": "A breathing eight-point YCA-style star rises from a polished medallion.",
+      "emphasis": "Its soft scale glow and a rising light trail emphasize inspiration without flicker.",
+      "exit": "The star glides upward and its glow settles."
+    },
+    {
+      "start": 7.32467,
+      "end": 8.32846,
+      "mode": "curious",
+      "caption": "STAY CURIOUS",
+      "entrance": "A dimensional book opens beneath a magnifying lens; fine learning lines resolve across the pages.",
+      "emphasis": "The lens sweeps once across the open pages and pauses on a warm point of light.",
+      "exit": "The book and lens drift apart into the next beat."
+    },
+    {
+      "start": 8.32846,
+      "end": 9.43698,
+      "mode": "safe",
+      "caption": "STAY SAFE",
+      "entrance": "An enamel shield and gold lock assemble from separate depth planes.",
+      "emphasis": "A calm rim light travels around the shield; no alarm flash or threat imagery.",
+      "exit": "The shield scales back and settles."
+    },
+    {
+      "start": 9.43698,
+      "end": 11.0272,
+      "mode": "academy",
+      "caption": "YAZZ COMMUNICATION ACADEMY",
+      "entrance": "The exact YCA medallion rises into a wreath-like gold frame; the academy name tracks in below.",
+      "emphasis": "The medallion receives one controlled warm highlight.",
+      "exit": "The brand plaque holds as the motto begins."
+    },
+    {
+      "start": 11.0272,
+      "end": 12.8631,
+      "mode": "motto",
+      "caption": "BE INSPIRED \u2022 LEARN TODAY \u2022 LEAD TOMORROW",
+      "entrance": "Three motto phrases appear on separate dimensional ribbons in order.",
+      "emphasis": "Each phrase brightens independently in time with the spoken motto.",
+      "exit": "The three ribbons align into a single end-card lockup."
+    },
+    {
+      "start": 12.8631,
+      "end": 13.9354,
+      "mode": "see2027",
+      "caption": "SEE YOU IN 2027",
+      "entrance": "The 2027 numerals rise above the YCA crest as the path lights converge.",
+      "emphasis": "A star glints once and the year resolves to a steady hold.",
+      "exit": "The title eases into the final greeting card."
+    },
+    {
+      "start": 13.9354,
+      "end": 15.856327,
+      "mode": "endcard",
+      "caption": "MERRY CHRISTMAS \u2022 PROSPEROUS NEW YEAR",
+      "entrance": "The complete brand, motto and holiday greeting settle into a clean centered composition.",
+      "emphasis": "Gold edges and soft snow hold at low intensity to keep the logo and words clear.",
+      "exit": "A slow warm fade closes the scene."
+    }
+  ],
+  "source_media": "User-provided community video 20260328_121721.mp4 used silently for the opening community shot; source audio excluded.",
+  "logo": "Exact Scene 1 medallion PNG reused unchanged.",
+  "animation": "Independent eased arrival, emphasis action and exit drift/fade per composition; three \u201cStay\u201d values receive separate animation beats; motto phrases highlight in sequence.",
+  "audio": "Original narration preserved; same subtle piano bed carried through from prior scenes; no additional music or sound effects."
+}

@@ -1,0 +1,38 @@
+{
+  "scene": "04",
+  "candidate": "exports/mp4/scene_04_new_year_v3_city_depth_review_candidate.mp4",
+  "visual_source": "Termux Python/Pillow frames_v3",
+  "audio_source": "exports/mp4/scene_04_new_year_v2_review_candidate.mp4",
+  "audio_bitstream_action": "AAC stream copied without filtering or re-encoding",
+  "decoded_audio_pcm_md5_source": "f6335b3eeea124b6866ce6566728880b",
+  "decoded_audio_pcm_md5_candidate": "f6335b3eeea124b6866ce6566728880b",
+  "decoded_audio_matches_source": true,
+  "ffmpeg_full_decode": "passed",
+  "video": {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "duration": "12.208333",
+    "nb_frames": "293"
+  },
+  "audio": {
+    "index": 1,
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "avg_frame_rate": "0/0",
+    "duration": "12.199002",
+    "nb_frames": "527"
+  },
+  "format": {
+    "duration": "12.208333",
+    "size": "4290875"
+  },
+  "encoding": "Ubuntu proot FFmpeg, H.264 High / AAC-LC"
+}

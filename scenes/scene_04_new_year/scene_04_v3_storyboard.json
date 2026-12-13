@@ -1,0 +1,76 @@
+{
+  "scene": "04",
+  "version": "v3",
+  "title": "A New Digital Future",
+  "duration_source_seconds": 12.199184,
+  "frames": 293,
+  "fps": 24,
+  "picture_duration": 12.208333333333334,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 2.37637,
+      "caption": "TOWARDS 2027",
+      "mode": "horizon",
+      "entrance": "A distant horizon opens through a dimensional portal; 2027 rises from the light and the perspective path draws toward it.",
+      "emphasis": "The year numerals brighten as a restrained forward lens sweep crosses the horizon.",
+      "exit": "The year recedes slightly as the luminous route continues toward the next composition."
+    },
+    {
+      "start": 2.37637,
+      "end": 5.91023,
+      "caption": "LEARN \u2022 INNOVATE \u2022 CREATE \u2022 LEAD",
+      "mode": "journey",
+      "entrance": "Four stepped plinths rise in sequence: open book, inventive light form, creative canvas and a leader\u2019s beacon.",
+      "emphasis": "Each plinth receives a separate light pulse in a forward-moving progression.",
+      "exit": "The four marks converge into a clean rising path."
+    },
+    {
+      "start": 5.91023,
+      "end": 8.09762,
+      "caption": "FRESH OPPORTUNITIES",
+      "mode": "opportunity",
+      "entrance": "An architectural doorway unfolds from a layered portal; branching illuminated paths open beyond it.",
+      "emphasis": "The central door swings open and a warm ray travels along the new routes.",
+      "exit": "The paths extend into the distance and the portal eases out."
+    },
+    {
+      "start": 8.09762,
+      "end": 9.25846,
+      "caption": "GREATER ACHIEVEMENTS",
+      "mode": "achievement",
+      "entrance": "A tiered podium builds upward from three shaded blocks; a star-laurel medallion lifts above it.",
+      "emphasis": "A focused gold gleam travels up the steps and resolves on the summit star.",
+      "exit": "The summit glow softens as the podium shifts back in depth."
+    },
+    {
+      "start": 9.25846,
+      "end": 10.4891,
+      "caption": "STRONGER PARTNERSHIPS",
+      "mode": "partnership",
+      "entrance": "Two human-centred emblems arrive from opposite sides and meet across a dimensional bridge.",
+      "emphasis": "Their separate orbit lines join into one stable gold connection.",
+      "exit": "The connection holds as the objects drift gently outward."
+    },
+    {
+      "start": 10.4891,
+      "end": 12.199184,
+      "caption": "COUNTLESS REASONS TO SMILE",
+      "mode": "smile",
+      "entrance": "A sculpted smile arc resolves inside a layered gold medallion as stars gather around it.",
+      "emphasis": "The orbiting lights settle into a warm, resolved constellation.",
+      "exit": "The full tableau eases into a calm gold-and-navy closing hold."
+    }
+  ],
+  "animation": "Each of six compositions has independent eased entrance, focus/emphasis event, and departing drift/fade. Within the learn/innovate/create/lead beat, four individually animated plinths rise and pulse in sequence.",
+  "background": "Layered high-rise skyline across the frame, recessed avenue with depth-scaled traffic moving toward and away from camera, parallax building planes, and warm blue-hour haze.",
+  "logo": "Exact Scene 1 medallion PNG reused unchanged.",
+  "timing_note": "Beat boundaries use measured narration silences. Word-level timing within phrases is editorial and must be checked in playback.",
+  "audio": "New narration-led mix uses the same soft piano bed as Scenes 1\u20133; original MP3 remains unchanged.",
+  "traffic": "Five depth-scaled cars move through staggered lanes in opposite directions; lane markers, window illumination and curb accents animate at restrained speeds.",
+  "composition_preservation": "All six approved Scene 4 compositions retain their V2 independent entrance, emphasis and exit, original beat timings and foreground hierarchy."
+}

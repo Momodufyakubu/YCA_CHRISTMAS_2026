@@ -1,0 +1,38 @@
+{
+  "candidate": "exports/mp4/scene_03_digital_safety_v1_review_candidate.mp4",
+  "streams": {
+    "video": {
+      "codec": "h264",
+      "resolution": "1920x1080",
+      "fps": "24/1",
+      "frames": 412,
+      "duration": 17.166667
+    },
+    "audio": {
+      "codec": "aac",
+      "sample_rate": 44100,
+      "channels": 2,
+      "duration": 17.161995
+    }
+  },
+  "source_narration_duration": 17.162449,
+  "source_narration_sha256": "b392c87d8345151e4957e31233f651ed5a090c5b6c06e70121afdd1773aec21b",
+  "narration_pcm_decode_prefix_matches": true,
+  "narration_modified": false,
+  "full_decode": "passed (Ubuntu FFmpeg -xerror)",
+  "packet_continuity": {
+    "video": {
+      "packets": 412,
+      "gaps_over_1ms": 0
+    },
+    "audio": {
+      "packets": 741,
+      "gaps_over_1ms": 0
+    }
+  },
+  "final_mix_lufs": -19.9,
+  "final_mix_true_peak_dbfs": -5.8,
+  "music_stem_lufs": -29.7,
+  "approved": false,
+  "human_playback_review": "pending"
+}

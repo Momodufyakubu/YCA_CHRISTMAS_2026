@@ -1,0 +1,45 @@
+{
+  "candidate": "exports/mp4/scene_01_intro_v13_harness_motion_candidate.mp4",
+  "specifications": {
+    "resolution": "1920x1080",
+    "fps": "24",
+    "video": "H.264",
+    "audio": "AAC",
+    "narration_duration_seconds": 9.952653
+  },
+  "creative_audio": "Reuses the V10 lower-level soft piano jazz mix unchanged; V13 changes picture motion only, with a cubic curved flight path and foreground occlusion.",
+  "mix_target_lufs": -20,
+  "first_pass_measurement": {
+    "input_i": "-14.51",
+    "input_tp": "0.00",
+    "input_lra": "2.50",
+    "input_thresh": "-24.68",
+    "output_i": "-20.61",
+    "output_tp": "-6.85",
+    "output_lra": "1.30",
+    "output_thresh": "-30.69",
+    "normalization_type": "dynamic",
+    "target_offset": "0.61"
+  },
+  "stems": {
+    "audio/scene_01_v8/scene_01_narration_v8.wav": {
+      "integrated_lufs": -15.6,
+      "true_peak_dbfs": -0.9
+    },
+    "audio/scene_01_v10/scene_01_v10_music_piano_jazz.wav": {
+      "integrated_lufs": -29.7,
+      "true_peak_dbfs": -12.7
+    },
+    "audio/scene_01_v10/scene_01_v10_effects_silence.wav": {
+      "integrated_lufs": -70.0,
+      "true_peak_dbfs": null
+    }
+  },
+  "final_mix": {
+    "integrated_lufs": -19.9,
+    "true_peak_dbfs": -5.6
+  },
+  "source_narration_sha256": "0344e63ce16d99fd8cf3528877eea2712e7b4ccc2275f5191014264a1d1e85c0",
+  "narration_stem_sha256": "55b598ca1f736263d85329339a23c10d195a9825a0e79c98e87c4334e869d7ee",
+  "encode_command": "ffmpeg -hide_banner -nostdin -y -framerate 24 -i /mnt/sdcard/YCA_CHRISTMAS_2026/scenes/scene_01_intro/frames_v13/frame_%04d.jpg -i /mnt/sdcard/YCA_CHRISTMAS_2026/audio/scene_01_v8/scene_01_narration_v8.wav -i /mnt/sdcard/YCA_CHRISTMAS_2026/audio/scene_01_v10/scene_01_v10_music_piano_jazz.wav -i /mnt/sdcard/YCA_CHRISTMAS_2026/audio/scene_01_v10/scene_01_v10_effects_silence.wav -filter_complex [1:a]apad=whole_dur=9.952653,atrim=duration=9.952653,asplit=2[narr][key];[2:a][key]sidechaincompress=threshold=0.12:ratio=2.0:attack=30:release=750:knee=8:makeup=1:link=0:detection=1[duck];[3:a]anull[fx];[narr][duck][fx]amix=inputs=3:duration=shortest:dropout_transition=0:weights=1 1 1:normalize=0,alimiter=limit=0.88:attack=5:release=100:latency=1[mix];[mix]loudnorm=I=-20:TP=-1.5:LRA=11:measured_I=-14.51:measured_TP=0.00:measured_LRA=2.50:measured_thresh=-24.68:offset=0.61:linear=true:print_format=json[final] -map 0:v:0 -map [final] -frames:v 239 -vf scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p -c:v libx264 -preset medium -crf 17 -profile:v high -level 4.1 -g 48 -bf 2 -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -c:a aac -b:a 192k -ar 44100 -movflags +faststart -metadata title=YCA Christmas 2026 - Scene 01 V13 Curved Sleigh Review Candidate -metadata artist=Yazz Communication Academy Ltd. /mnt/sdcard/YCA_CHRISTMAS_2026/exports/mp4/scene_01_intro_v13_harness_motion_candidate.mp4"
+}

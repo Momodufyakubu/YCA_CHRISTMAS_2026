@@ -1,0 +1,45 @@
+{
+  "candidate": "exports/mp4/scene_04_new_year_v2_review_candidate.mp4",
+  "resolution": "1920x1080",
+  "fps": 24,
+  "frames": 293,
+  "picture_duration_seconds": 12.208333333333334,
+  "measured_source_narration_duration_seconds": 12.199184,
+  "original_narration_sha256": "a7569c95671867d34419415b3d3a33394cac6cd9660d90c053e3f7099ad2659d",
+  "original_narration_modified": false,
+  "narration_stem": "audio/scene_04_v2/scene_04_v2_narration.wav",
+  "music_stem": "audio/scene_04_v2/scene_04_v2_music_piano_jazz.wav",
+  "music_source": "Scene 1 V10 soft piano bed reused at established level, loop crossfaded with opening/closing fades",
+  "effects_stem": "audio/scene_04_v2/scene_04_v2_effects_silence.wav",
+  "effects": "intentionally silent",
+  "first_pass_loudness": {
+    "input_i": "-14.53",
+    "input_tp": "-0.00",
+    "input_lra": "3.10",
+    "input_thresh": "-24.70",
+    "output_i": "-20.76",
+    "output_tp": "-6.44",
+    "output_lra": "2.00",
+    "output_thresh": "-30.94",
+    "normalization_type": "dynamic",
+    "target_offset": "0.76"
+  },
+  "narration_loudness": {
+    "integrated_lufs": -15.3,
+    "true_peak_dbfs": -1.0
+  },
+  "music_loudness": {
+    "integrated_lufs": -30.1,
+    "true_peak_dbfs": -12.7
+  },
+  "effects_loudness": {
+    "integrated_lufs": -70.0,
+    "true_peak_dbfs": null
+  },
+  "final_mix_loudness": {
+    "integrated_lufs": -19.7,
+    "true_peak_dbfs": -5.5
+  },
+  "encoding": "Ubuntu proot FFmpeg H.264/AAC",
+  "frames_generated_with": "Termux Python/Pillow"
+}

@@ -1,0 +1,50 @@
+{
+  "candidate": "exports/mp4/scene_05_christmas_new_year_v2_review_candidate.mp4",
+  "probe": {
+    "programs": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "avg_frame_rate": "24/1",
+        "duration": "15.875000",
+        "nb_read_frames": "381"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "duration": "15.856009",
+        "nb_read_frames": "683"
+      }
+    ],
+    "format": {
+      "duration": "15.875000",
+      "size": "8817227"
+    }
+  },
+  "audio_packet_count": 684,
+  "audio_gaps_gt_24ms_seconds": [],
+  "checks": {
+    "width": true,
+    "height": true,
+    "avg_frame_rate": true,
+    "nb_read_frames": true,
+    "codec_name": true,
+    "audio_aac": true,
+    "audio_stereo": true,
+    "full_decode": true,
+    "audio_packet_gap_gt_24ms": true,
+    "narration_original_hash_unchanged": true,
+    "video_frames_expected": true
+  },
+  "all_technical_checks_passed": true
+}

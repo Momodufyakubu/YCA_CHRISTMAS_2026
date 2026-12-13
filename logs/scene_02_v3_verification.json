@@ -1,0 +1,41 @@
+{
+  "file": "exports/mp4/scene_02_connection_v3_live_action_review_candidate_fullframe.mp4",
+  "probe": {
+    "programs": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "avg_frame_rate": "24/1",
+        "duration": "13.583333",
+        "nb_frames": "326"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "duration": "13.557007",
+        "nb_frames": "585"
+      }
+    ],
+    "format": {
+      "duration": "13.583333"
+    }
+  },
+  "full_decode": "passed (Ubuntu FFmpeg -xerror)",
+  "aac_packet_md5": "aa52365c5910107e989afa6ce9483aff",
+  "matches_v1_aac": true,
+  "original_narration_sha256": "05d2212ea74f5e264032ba18580f287065d66d1ab4e526b8f151671c6fdf2bf2",
+  "source_footage_audio": "excluded",
+  "frames": 326,
+  "frame_rate": "24/1",
+  "resolution": "1920x1080",
+  "approved": false,
+  "note": "Human playback review pending."
+}

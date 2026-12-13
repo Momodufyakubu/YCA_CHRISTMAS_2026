@@ -1,0 +1,55 @@
+{
+  "scene": "03",
+  "title": "A Gift of Digital Safety",
+  "narration": "audio/narration/sc_03.mp3",
+  "duration_source_seconds": 17.162449,
+  "frames": 412,
+  "fps": 24,
+  "picture_duration": 17.166666666666668,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 4.684,
+      "caption": "SAFETY MATTERS",
+      "mode": "safety"
+    },
+    {
+      "start": 4.684,
+      "end": 6.202,
+      "caption": "PROTECT YOUR PASSWORDS",
+      "mode": "password"
+    },
+    {
+      "start": 6.202,
+      "end": 7.616,
+      "caption": "THINK BEFORE YOU CLICK",
+      "mode": "click"
+    },
+    {
+      "start": 7.616,
+      "end": 9.794,
+      "caption": "KEEP YOUR PERSONAL INFORMATION PRIVATE",
+      "mode": "privacy"
+    },
+    {
+      "start": 9.794,
+      "end": 12.397,
+      "caption": "NEVER TRUST EVERY MESSAGE OR LINK",
+      "mode": "message"
+    },
+    {
+      "start": 12.397,
+      "end": 17.162449,
+      "caption": "DIGITALLY SKILLED. DIGITALLY RESPONSIBLE.",
+      "mode": "responsible"
+    }
+  ],
+  "timing_basis": "cuts coincide with detected pauses; phrase onset timing is editorial and should be reviewed in playback",
+  "logo": "reused exact Scene 1 medallion image; source asset untouched",
+  "visual_direction": "premium navy-and-gold cinematic 2.5D cybersecurity; reassuring, non-threatening",
+  "source_audio": "not applicable; all picture built from authored vector artwork"
+}

@@ -1,0 +1,40 @@
+{
+  "candidate": "exports/mp4/scene_02_connection_v2_review_candidate.mp4",
+  "full_decode": "passed",
+  "specifications": {
+    "width": 1920,
+    "height": 1080,
+    "display_aspect_ratio": "16:9",
+    "fps": "24/1",
+    "video_codec": "h264",
+    "video_frames": 326,
+    "video_duration_seconds": 13.583333,
+    "audio_codec": "aac",
+    "audio_channels": 2,
+    "audio_sample_rate": "44100",
+    "audio_duration_seconds": 13.557007,
+    "container_duration_seconds": 13.583333
+  },
+  "audio_mix_ebu_r128": {
+    "integrated_lufs": -19.7,
+    "true_peak_dbfs": -5.0
+  },
+  "stream_packet_continuity": {
+    "video": {
+      "packet_count": 326,
+      "gaps_over_1_5ms": [],
+      "max_gap_seconds": 0
+    },
+    "audio": {
+      "packet_count": 585,
+      "gaps_over_1_5ms": [],
+      "max_gap_seconds": 0
+    }
+  },
+  "original_narration_sha256": "05d2212ea74f5e264032ba18580f287065d66d1ab4e526b8f151671c6fdf2bf2",
+  "original_narration_sha256_matches_v1": true,
+  "v1_v2_encoded_aac_stream_md5": "MD5=aa52365c5910107e989afa6ce9483aff",
+  "v1_v2_audio_streams_match_bit_exactly": true,
+  "narration_stem_sha256": "537be2885178ca8e1df385ec19a75b1006fd78d5e3da9bec56902f5fe25dfb4a",
+  "notes": "CFR/AAC mux duration reflects the 24 fps frame grid and AAC packetization. V2 copies V1 AAC bit-for-bit; original narration MP3 is not modified or time-stretched."
+}

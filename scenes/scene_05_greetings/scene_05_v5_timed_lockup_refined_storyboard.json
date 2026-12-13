@@ -1,0 +1,73 @@
+{
+  "scene": "05",
+  "version": "v5-timed-lockup",
+  "title": "Christmas and New Year Greetings",
+  "duration_source_seconds": 15.856327,
+  "frames": 381,
+  "fps": 24,
+  "picture_duration": 15.875,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 2.69825,
+      "mode": "community",
+      "caption": "FROM ALL OF US AT YAZZ COMMUNICATION ACADEMY",
+      "entrance": "A live YCA community picture glides into a raised gold-edged frame; a short warm reveal supports the personal greeting.",
+      "emphasis": "The group receives a gentle camera push and warm highlight; logo remains steady in the corner.",
+      "exit": "The community frame lifts back as festive light fills the stage."
+    },
+    {
+      "start": 2.69825,
+      "end": 5.88916,
+      "mode": "greeting",
+      "caption": "MERRY CHRISTMAS \u2022 A PROSPEROUS NEW YEAR",
+      "entrance": "A deep navy greeting card unfolds between illuminated firs, ornaments and dimensional gifts.",
+      "emphasis": "Merry Christmas resolves first; the New Year line follows with a restrained gold sweep.",
+      "exit": "Baubles sway outward as the greeting plaque eases away."
+    },
+    {
+      "start": 5.88916,
+      "end": 7.32467,
+      "mode": "inspired",
+      "caption": "STAY INSPIRED",
+      "entrance": "A breathing eight-point YCA-style star rises from a polished medallion.",
+      "emphasis": "Its soft scale glow and a rising light trail emphasize inspiration without flicker.",
+      "exit": "The star glides upward and its glow settles."
+    },
+    {
+      "start": 7.32467,
+      "end": 8.32846,
+      "mode": "curious",
+      "caption": "STAY CURIOUS",
+      "entrance": "A dimensional book opens beneath a magnifying lens; fine learning lines resolve across the pages.",
+      "emphasis": "The lens sweeps once across the open pages and pauses on a warm point of light.",
+      "exit": "The book and lens drift apart into the next beat."
+    },
+    {
+      "start": 8.32846,
+      "end": 9.0,
+      "mode": "safe",
+      "caption": "STAY SAFE",
+      "entrance": "An enamel shield and gold lock assemble from separate depth planes.",
+      "emphasis": "A calm rim light travels around the shield; no alarm flash or threat imagery.",
+      "exit": "The shield scales back as the academy identity arrives at the 9-second cue."
+    },
+    {
+      "start": 9.0,
+      "end": 15.856327,
+      "mode": "academy_lockup",
+      "caption": "YAZZ COMMUNICATION ACADEMY \u2022 BE INSPIRED \u2022 LEARN TODAY \u2022 LEAD TOMORROW \u2022 SEE YOU IN 2027",
+      "entrance": "The original YCA logo and academy name enter at 9 seconds. At 11 seconds the motto appears centered below the name; the entire identity holds. At 14 seconds \u201cSEE YOU IN 2027\u201d joins beneath it and remains through the end.",
+      "emphasis": "A gentle highlight passes across the unchanged logo medallion; the motto and final greeting each have their own eased reveal.",
+      "exit": "The complete brand lockup remains legible through the narration end and eases out with the scene fade."
+    }
+  ],
+  "source_media": "User-provided community video 20260328_121721.mp4 used silently for the opening community shot; source audio excluded.",
+  "logo": "Exact Scene 1 medallion PNG reused unchanged in a centered 428 px gold and glass medallion.",
+  "animation": "From 9.0 s the logo and academy name enter and hold to 11.0 s; at 11.0 s the centered motto reveals directly below the name; logo, name and motto hold through 14.0 s. At 14.0 s See You in 2027 reveals below the motto and holds to scene end.",
+  "audio": "Original narration preserved; same subtle piano bed carried through from prior scenes; no additional music or sound effects."
+}

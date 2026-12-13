@@ -1,0 +1,191 @@
+LOUDNESS FIRST PASS
+Input #0, wav, from '/mnt/sdcard/YCA_CHRISTMAS_2026/audio/scene_01_v4/scene_01_narration_v4.wav':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Duration: 00:00:09.91, bitrate: 2116 kb/s
+  Stream #0:0: Audio: pcm_s24le ([1][0][0][0] / 0x0001), 44100 Hz, stereo, s32 (24 bit), 2116 kb/s
+[aist#1:0/pcm_s24le @ 0x55000a6520] Guessed Channel Layout: stereo
+Input #1, wav, from '/mnt/sdcard/YCA_CHRISTMAS_2026/audio/scene_01_v4/scene_01_music_v4.wav':
+  Duration: 00:00:09.95, bitrate: 2116 kb/s
+  Stream #1:0: Audio: pcm_s24le ([1][0][0][0] / 0x0001), 44100 Hz, 2 channels, s32 (24 bit), 2116 kb/s
+[aist#2:0/pcm_s24le @ 0x55000a67c0] Guessed Channel Layout: stereo
+Input #2, wav, from '/mnt/sdcard/YCA_CHRISTMAS_2026/audio/scene_01_v4/scene_01_sfx_v4.wav':
+  Duration: 00:00:09.95, bitrate: 2116 kb/s
+  Stream #2:0: Audio: pcm_s24le ([1][0][0][0] / 0x0001), 44100 Hz, 2 channels, s32 (24 bit), 2116 kb/s
+Stream mapping:
+  Stream #0:0 (pcm_s24le) -> apad:default
+  Stream #1:0 (pcm_s24le) -> sidechaincompress
+  Stream #2:0 (pcm_s24le) -> sidechaincompress
+  loudnorm:default -> Stream #0:0 (pcm_s16le)
+Output #0, null, to 'pipe:':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0: Audio: pcm_s16le, 192000 Hz, stereo, s16, 6144 kb/s
+    Metadata:
+      encoder         : Lavc60.31.102 pcm_s16le
+[out#0/null @ 0x550016d6f0] video:0kB audio:7464kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+size=N/A time=00:00:07.10 bitrate=N/A speed=1.57x    
+[Parsed_loudnorm_6 @ 0x55001701e0] 
+{
+	"input_i" : "-14.55",
+	"input_tp" : "-0.00",
+	"input_lra" : "2.60",
+	"input_thresh" : "-24.82",
+	"output_i" : "-16.58",
+	"output_tp" : "-2.73",
+	"output_lra" : "1.30",
+	"output_thresh" : "-26.71",
+	"normalization_type" : "dynamic",
+	"target_offset" : "0.58"
+}
+
+
+ENCODE COMMAND
+ffmpeg -hide_banner -nostdin -y -framerate 24 -i /mnt/sdcard/YCA_CHRISTMAS_2026/scenes/scene_01_intro/frames_v4/frame_%04d.jpg -i /mnt/sdcard/YCA_CHRISTMAS_2026/audio/scene_01_v4/scene_01_narration_v4.wav -i /mnt/sdcard/YCA_CHRISTMAS_2026/audio/scene_01_v4/scene_01_music_v4.wav -i /mnt/sdcard/YCA_CHRISTMAS_2026/audio/scene_01_v4/scene_01_sfx_v4.wav -filter_complex [1:a]apad=whole_dur=9.952653,asplit=3[narr][keym][keys];[2:a][keym]sidechaincompress=threshold=0.06:ratio=3.4:attack=25:release=430:knee=4:makeup=1:link=0:detection=1[dm];[3:a][keys]sidechaincompress=threshold=0.045:ratio=2.2:attack=15:release=260:knee=3:makeup=1:link=0:detection=1[ds];[narr][dm][ds]amix=inputs=3:duration=shortest:dropout_transition=0:weights='1 1 1':normalize=0,alimiter=limit=0.89:attack=5:release=60:latency=1[mix];[mix]loudnorm=I=-16:TP=-1.5:LRA=11:measured_I=-14.55:measured_TP=-0.00:measured_LRA=2.60:measured_thresh=-24.82:offset=0.58:linear=true:print_format=json[final] -map 0:v:0 -map [final] -vf scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p -c:v libx264 -preset medium -crf 17 -profile:v high -level 4.1 -g 48 -bf 2 -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -c:a aac -b:a 192k -ar 44100 -shortest -movflags +faststart -metadata title=YCA Christmas 2026 - Scene 01 v4 candidate -metadata artist=Yazz Communication Academy Ltd. -metadata comment=Isolated Scene 01 v4 enhancement; original narration preserved /mnt/sdcard/YCA_CHRISTMAS_2026/exports/mp4/scene_01_intro_v4.mp4
+
+ENCODE STDOUT
+
+
+ENCODE STDERR
+[mjpeg @ 0x55000ab4a0] EOI missing, emulating
+Input #0, image2, from '/mnt/sdcard/YCA_CHRISTMAS_2026/scenes/scene_01_intro/frames_v4/frame_%04d.jpg':
+  Duration: 00:00:09.96, start: 0.000000, bitrate: N/A
+  Stream #0:0: Video: mjpeg (Baseline), yuvj444p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 24 fps, 24 tbr, 24 tbn
+Input #1, wav, from '/mnt/sdcard/YCA_CHRISTMAS_2026/audio/scene_01_v4/scene_01_narration_v4.wav':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Duration: 00:00:09.91, bitrate: 2116 kb/s
+  Stream #1:0: Audio: pcm_s24le ([1][0][0][0] / 0x0001), 44100 Hz, stereo, s32 (24 bit), 2116 kb/s
+[aist#2:0/pcm_s24le @ 0x55001e5e40] Guessed Channel Layout: stereo
+Input #2, wav, from '/mnt/sdcard/YCA_CHRISTMAS_2026/audio/scene_01_v4/scene_01_music_v4.wav':
+  Duration: 00:00:09.95, bitrate: 2116 kb/s
+  Stream #2:0: Audio: pcm_s24le ([1][0][0][0] / 0x0001), 44100 Hz, 2 channels, s32 (24 bit), 2116 kb/s
+[aist#3:0/pcm_s24le @ 0x5500226680] Guessed Channel Layout: stereo
+Input #3, wav, from '/mnt/sdcard/YCA_CHRISTMAS_2026/audio/scene_01_v4/scene_01_sfx_v4.wav':
+  Duration: 00:00:09.95, bitrate: 2116 kb/s
+  Stream #3:0: Audio: pcm_s24le ([1][0][0][0] / 0x0001), 44100 Hz, 2 channels, s32 (24 bit), 2116 kb/s
+Stream mapping:
+  Stream #1:0 (pcm_s24le) -> apad:default (graph 0)
+  Stream #2:0 (pcm_s24le) -> sidechaincompress (graph 0)
+  Stream #3:0 (pcm_s24le) -> sidechaincompress (graph 0)
+  Stream #0:0 -> #0:0 (mjpeg (native) -> h264 (libx264))
+  loudnorm:default (graph 0) -> Stream #0:1 (aac)
+[in#0/image2 @ 0x55000a9680] Thread message queue blocking; consider raising the thread_queue_size option (current value: 8)
+[swscaler @ 0x550024abe0] deprecated pixel format used, make sure you did set range correctly
+[libx264 @ 0x550022f6a0] using SAR=1/1
+[libx264 @ 0x550022f6a0] using cpu capabilities: ARMv8 NEON
+[libx264 @ 0x550022f6a0] profile High, level 4.1, 4:2:0, 8-bit
+[libx264 @ 0x550022f6a0] 264 - core 164 r3108 31e19f9 - H.264/MPEG-4 AVC codec - Copyleft 2003-2023 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=12 lookahead_threads=2 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=2 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=48 keyint_min=4 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=17.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to '/mnt/sdcard/YCA_CHRISTMAS_2026/exports/mp4/scene_01_intro_v4.mp4':
+  Metadata:
+    title           : YCA Christmas 2026 - Scene 01 v4 candidate
+    artist          : Yazz Communication Academy Ltd.
+    comment         : Isolated Scene 01 v4 enhancement; original narration preserved
+    encoder         : Lavf60.16.100
+  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 24 fps, 12288 tbn
+    Metadata:
+      encoder         : Lavc60.31.102 libx264
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+  Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 192 kb/s
+    Metadata:
+      encoder         : Lavc60.31.102 aac
+frame=    0 fps=0.0 q=0.0 size=       0kB time=N/A bitrate=N/A speed=N/A    
+frame=    0 fps=0.0 q=0.0 size=       0kB time=00:00:00.09 bitrate=   4.1kbits/s speed=0.0423x    
+frame=    0 fps=0.0 q=0.0 size=       0kB time=00:00:00.37 bitrate=   1.0kbits/s speed=0.138x    
+frame=    0 fps=0.0 q=0.0 size=       0kB time=00:00:00.46 bitrate=   0.8kbits/s speed=0.144x    
+frame=    0 fps=0.0 q=0.0 size=       0kB time=00:00:00.67 bitrate=   0.6kbits/s speed=0.179x    
+frame=    0 fps=0.0 q=0.0 size=       0kB time=00:00:00.95 bitrate=   0.4kbits/s speed=0.223x    
+frame=    0 fps=0.0 q=0.0 size=       0kB time=00:00:01.09 bitrate=   0.4kbits/s speed=0.229x    
+frame=    0 fps=0.0 q=0.0 size=       0kB time=00:00:01.30 bitrate=   0.3kbits/s speed=0.246x    
+frame=    0 fps=0.0 q=0.0 size=       0kB time=00:00:01.46 bitrate=   0.3kbits/s speed=0.253x    
+frame=    0 fps=0.0 q=0.0 size=       0kB time=00:00:01.67 bitrate=   0.2kbits/s speed=0.242x    
+frame=    0 fps=0.0 q=0.0 size=       0kB time=00:00:01.88 bitrate=   0.2kbits/s speed=0.253x    
+frame=    0 fps=0.0 q=0.0 size=       0kB time=00:00:01.95 bitrate=   0.2kbits/s speed=0.243x    
+frame=    0 fps=0.0 q=0.0 size=       0kB time=00:00:02.08 bitrate=   0.2kbits/s speed=0.245x    
+frame=    2 fps=0.2 q=22.0 size=       0kB time=00:00:02.15 bitrate=   0.2kbits/s speed=0.239x    
+frame=    4 fps=0.4 q=22.0 size=       0kB time=00:00:02.36 bitrate=   0.2kbits/s speed=0.247x    
+frame=    8 fps=0.8 q=22.0 size=       0kB time=00:00:02.46 bitrate=   0.2kbits/s speed=0.241x    
+frame=   11 fps=1.0 q=22.0 size=       0kB time=00:00:02.57 bitrate=   0.1kbits/s speed=0.24x    
+frame=   14 fps=1.2 q=22.0 size=     256kB time=00:00:02.67 bitrate= 785.5kbits/s speed=0.237x    
+frame=   18 fps=1.5 q=22.0 size=     512kB time=00:00:02.87 bitrate=1456.9kbits/s speed=0.242x    
+frame=   21 fps=1.7 q=22.0 size=    1024kB time=00:00:02.94 bitrate=2844.8kbits/s speed=0.236x    
+frame=   24 fps=1.8 q=22.0 size=    1280kB time=00:00:03.15 bitrate=3320.6kbits/s speed=0.241x    
+frame=   28 fps=2.0 q=22.0 size=    1536kB time=00:00:03.29 bitrate=3816.3kbits/s speed=0.24x    
+frame=   32 fps=2.2 q=22.0 size=    2048kB time=00:00:03.45 bitrate=4849.3kbits/s speed=0.242x    
+frame=   35 fps=2.4 q=22.0 size=    2304kB time=00:00:03.66 bitrate=5144.7kbits/s speed=0.248x    
+frame=   39 fps=2.5 q=22.0 size=    2816kB time=00:00:03.78 bitrate=6095.1kbits/s speed=0.246x    
+frame=   42 fps=2.6 q=22.0 size=    3072kB time=00:00:03.87 bitrate=6489.9kbits/s speed=0.244x    
+frame=   45 fps=2.7 q=22.0 size=    3328kB time=00:00:03.97 bitrate=6866.3kbits/s speed=0.242x    
+frame=   48 fps=2.8 q=22.0 size=    3584kB time=00:00:04.17 bitrate=7024.7kbits/s speed=0.247x    
+frame=   52 fps=3.0 q=22.0 size=    4096kB time=00:00:04.29 bitrate=7811.3kbits/s speed=0.246x    
+frame=   56 fps=3.1 q=22.0 size=    4352kB time=00:00:04.45 bitrate=7996.9kbits/s speed=0.247x    
+frame=   59 fps=3.2 q=22.0 size=    4608kB time=00:00:04.57 bitrate=8252.4kbits/s speed=0.245x    
+frame=   62 fps=3.2 q=22.0 size=    4864kB time=00:00:04.66 bitrate=8537.5kbits/s speed=0.243x    
+frame=   65 fps=3.3 q=22.0 size=    5120kB time=00:00:04.87 bitrate=8601.7kbits/s speed=0.247x    
+frame=   69 fps=3.4 q=22.0 size=    5376kB time=00:00:04.96 bitrate=8862.9kbits/s speed=0.244x    
+frame=   72 fps=3.4 q=19.0 size=    5632kB time=00:00:05.17 bitrate=8910.3kbits/s speed=0.244x    
+frame=   76 fps=3.5 q=22.0 size=    5888kB time=00:00:05.29 bitrate=9111.0kbits/s speed=0.243x    
+frame=   80 fps=3.6 q=22.0 size=    6144kB time=00:00:05.45 bitrate=9223.9kbits/s speed=0.244x    
+frame=   83 fps=3.6 q=22.0 size=    6400kB time=00:00:05.59 bitrate=9369.0kbits/s speed=0.244x    
+frame=   86 fps=3.7 q=22.0 size=    6912kB time=00:00:05.80 bitrate=9754.3kbits/s speed=0.248x    
+frame=   90 fps=3.8 q=22.0 size=    7168kB time=00:00:05.87 bitrate=9995.6kbits/s speed=0.245x    
+frame=   93 fps=3.8 q=22.0 size=    7424kB time=00:00:05.96 bitrate=10191.5kbits/s speed=0.244x    
+frame=   96 fps=3.8 q=22.0 size=    7680kB time=00:00:06.17 bitrate=10186.2kbits/s speed=0.247x    
+frame=  100 fps=3.9 q=22.0 size=    7936kB time=00:00:06.29 bitrate=10331.5kbits/s speed=0.246x    
+frame=  103 fps=3.9 q=22.0 size=    8192kB time=00:00:06.45 bitrate=10396.2kbits/s speed=0.247x    
+frame=  106 fps=4.0 q=22.0 size=    8448kB time=00:00:06.59 bitrate=10494.6kbits/s speed=0.247x    
+frame=  109 fps=4.0 q=22.0 size=    8704kB time=00:00:06.66 bitrate=10699.6kbits/s speed=0.245x    
+frame=  112 fps=4.0 q=22.0 size=    8960kB time=00:00:06.87 bitrate=10679.4kbits/s speed=0.247x    
+frame=  115 fps=4.1 q=22.0 size=    9216kB time=00:00:06.96 bitrate=10838.1kbits/s speed=0.246x    
+frame=  119 fps=4.1 q=22.0 size=    9472kB time=00:00:07.03 bitrate=11028.8kbits/s speed=0.244x    
+frame=  124 fps=4.2 q=22.0 size=    9984kB time=00:00:07.03 bitrate=11625.0kbits/s speed=0.239x    
+frame=  128 fps=4.3 q=22.0 size=   10240kB time=00:00:07.03 bitrate=11923.1kbits/s speed=0.234x    
+frame=  132 fps=4.3 q=22.0 size=   10496kB time=00:00:07.03 bitrate=12221.1kbits/s speed=0.23x    
+frame=  136 fps=4.4 q=22.0 size=   11008kB time=00:00:07.03 bitrate=12817.3kbits/s speed=0.226x    
+frame=  140 fps=4.4 q=22.0 size=   11520kB time=00:00:07.03 bitrate=13413.4kbits/s speed=0.222x    
+frame=  143 fps=4.4 q=22.0 size=   11776kB time=00:00:07.03 bitrate=13711.5kbits/s speed=0.217x    
+frame=  146 fps=4.4 q=22.0 size=   11776kB time=00:00:07.03 bitrate=13711.5kbits/s speed=0.213x    
+frame=  150 fps=4.5 q=22.0 size=   12288kB time=00:00:07.03 bitrate=14307.7kbits/s speed=0.21x    
+frame=  156 fps=4.6 q=22.0 size=   12544kB time=00:00:07.03 bitrate=14605.7kbits/s speed=0.206x    
+frame=  158 fps=4.5 q=22.0 size=   12800kB time=00:00:07.03 bitrate=14903.8kbits/s speed=0.203x    
+frame=  161 fps=4.6 q=22.0 size=   13056kB time=00:00:07.03 bitrate=15201.9kbits/s speed=0.199x    
+frame=  165 fps=4.6 q=22.0 size=   13312kB time=00:00:07.03 bitrate=15500.0kbits/s speed=0.196x    
+frame=  169 fps=4.6 q=22.0 size=   13568kB time=00:00:07.03 bitrate=15798.0kbits/s speed=0.193x    
+frame=  172 fps=4.7 q=22.0 size=   13824kB time=00:00:07.08 bitrate=15987.8kbits/s speed=0.192x    
+frame=  176 fps=4.7 q=22.0 size=   13824kB time=00:00:07.25 bitrate=15620.2kbits/s speed=0.193x    
+frame=  181 fps=4.7 q=22.0 size=   13824kB time=00:00:07.45 bitrate=15183.9kbits/s speed=0.195x    
+[mp4 @ 0x550022eb00] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 0x550022ea30] video:18735kB audio:236kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 0.044168%
+frame=  239 fps=5.4 q=-1.0 Lsize=   18979kB time=00:00:09.91 bitrate=15679.6kbits/s speed=0.225x    
+[Parsed_loudnorm_6 @ 0x5500a12e50] 
+{
+	"input_i" : "-14.55",
+	"input_tp" : "-0.00",
+	"input_lra" : "2.60",
+	"input_thresh" : "-24.82",
+	"output_i" : "-16.01",
+	"output_tp" : "-2.15",
+	"output_lra" : "1.30",
+	"output_thresh" : "-26.13",
+	"normalization_type" : "dynamic",
+	"target_offset" : "0.01"
+}
+[libx264 @ 0x550022f6a0] frame I:6     Avg QP:11.98  size:195585
+[libx264 @ 0x550022f6a0] frame P:105   Avg QP:16.45  size: 90925
+[libx264 @ 0x550022f6a0] frame B:128   Avg QP:17.00  size: 66119
+[libx264 @ 0x550022f6a0] consecutive B-frames: 18.8%  3.3% 77.8%
+[libx264 @ 0x550022f6a0] mb I  I16..4: 18.6% 73.2%  8.2%
+[libx264 @ 0x550022f6a0] mb P  I16..4:  1.2% 19.9%  1.1%  P16..4: 41.6% 22.7% 10.6%  0.0%  0.0%    skip: 2.9%
+[libx264 @ 0x550022f6a0] mb B  I16..4:  0.2%  3.5%  0.1%  B16..8: 44.6% 17.2%  4.0%  direct:19.4%  skip:11.0%  L0:51.6% L1:33.1% BI:15.2%
+[libx264 @ 0x550022f6a0] 8x8 transform intra:87.5% inter:31.8%
+[libx264 @ 0x550022f6a0] coded y,uvDC,uvAC intra: 80.8% 46.3% 20.7% inter: 67.1% 16.8% 1.9%
+[libx264 @ 0x550022f6a0] i16 v,h,dc,p: 60% 15%  9% 16%
+[libx264 @ 0x550022f6a0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 10%  9% 65%  3%  3%  2%  2%  2%  4%
+[libx264 @ 0x550022f6a0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 18% 36%  5%  6%  5%  4%  4%  3%
+[libx264 @ 0x550022f6a0] i8c dc,h,v,p: 60% 28%  9%  3%
+[libx264 @ 0x550022f6a0] Weighted P-Frames: Y:25.7% UV:21.0%
+[libx264 @ 0x550022f6a0] ref P L0: 48.7%  6.0% 28.9% 15.6%  0.9%
+[libx264 @ 0x550022f6a0] ref B L0: 54.5% 35.1% 10.5%
+[libx264 @ 0x550022f6a0] kb/s:15411.32
+[aac @ 0x5500237e60] Qavg: 621.028

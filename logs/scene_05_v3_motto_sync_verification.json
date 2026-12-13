@@ -1,0 +1,15 @@
+{
+  "candidate": "exports/mp4/scene_05_christmas_new_year_v3_review_candidate.mp4",
+  "full_decode_passed": true,
+  "audio_decoded_pcm_matches_v2": true,
+  "audio_pcm_sha256": "5dadf970bdf7f6f08132b9daa8f21bfd930789b146af1d2c2788f106102c815f",
+  "audio_pcm_bytes": 2797568,
+  "fps": 24,
+  "frame_count": 381,
+  "narration_source_sha256": "0f8ba9b32ce695b4b463104c21715d516c4492e786bcf76b95c4a939420b7f52",
+  "motto_hold_frame_range": [
+    302,
+    308
+  ],
+  "v2_preserved": true
+}

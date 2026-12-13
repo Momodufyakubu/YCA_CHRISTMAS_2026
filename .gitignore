@@ -1,0 +1,32 @@
+# Python / editor artifacts
+__pycache__/
+*.pyc
+.DS_Store
+*.bak
+
+# Raw source footage (>100 MB, exceeds GitHub file size limit) & intermediate render assets
+assets/illustrations/
+scenes/**/frames*/
+scenes/**/build/
+scenes/**/work*/
+scenes/**/render*/
+scenes/**/*.png
+scenes/**/*.jpg
+scenes/**/*.mp4
+
+# Intermediate Phase 2 frame dumps, temp MP4s, and large WAV mixes
+phase2_polish/frames_*/
+phase2_polish/tmp_*/
+phase2_polish/*.wav
+phase2_polish/*.mp3
+phase2_polish/tmp_*.mp4
+
+# Intermediate audio stems & candidate mixes (source narration MP3s & sync manifests are kept)
+audio/scene_*/
+audio/continuous_joy_*/
+audio/phase1_*/
+audio/sound_effects/
+
+# Superseded per-scene & intermediate candidate MP4s (final 16:9 and 9:16 masters are kept)
+exports/mp4/scene_*.mp4
+exports/mp4/YCA_Christmas_2026_complete_phase2_polish_candidate.mp4

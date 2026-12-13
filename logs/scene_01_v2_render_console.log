@@ -1,0 +1,36 @@
+YCA Christmas 2026 - Scene 01 v2
+master: 1920x1080 @ 30 fps, 12.0s, 360 frames
+visual sources loaded
+frames   1/360   0.00s  3.89 fps  eta 1m 32.3s
+frames  15/360   0.47s  3.23 fps  eta 1m 46.7s
+frames  30/360   0.97s  2.79 fps  eta 1m 58.1s
+frames  45/360   1.47s  2.59 fps  eta 2m 01.6s
+frames  60/360   1.97s  2.53 fps  eta 1m 58.3s
+frames  75/360   2.47s  2.50 fps  eta 1m 53.9s
+frames  90/360   2.97s  2.48 fps  eta 1m 48.8s
+frames 105/360   3.47s  2.45 fps  eta 1m 43.9s
+frames 120/360   3.97s  2.45 fps  eta 1m 37.9s
+frames 135/360   4.47s  2.45 fps  eta 1m 31.7s
+frames 150/360   4.97s  2.45 fps  eta 1m 25.9s
+frames 165/360   5.47s  2.44 fps  eta 1m 19.9s
+frames 180/360   5.97s  2.43 fps  eta 1m 14.1s
+frames 195/360   6.47s  2.43 fps  eta 1m 08.0s
+frames 210/360   6.97s  2.43 fps  eta 1m 01.8s
+frames 225/360   7.47s  2.43 fps  eta 0m 55.6s
+frames 240/360   7.97s  2.43 fps  eta 0m 49.4s
+frames 255/360   8.47s  2.42 fps  eta 0m 43.4s
+frames 270/360   8.97s  2.42 fps  eta 0m 37.2s
+frames 285/360   9.47s  2.42 fps  eta 0m 31.0s
+frames 300/360   9.97s  2.42 fps  eta 0m 24.8s
+frames 315/360  10.47s  2.42 fps  eta 0m 18.6s
+frames 330/360  10.97s  2.42 fps  eta 0m 12.4s
+frames 345/360  11.47s  2.42 fps  eta 0m 06.2s
+frames 360/360  11.97s  2.42 fps  eta 0m 00.0s
+frame render complete in 2m 28.8s
+encoding: ffmpeg -y -hide_banner -framerate 30 -i /mnt/sdcard/YCA_CHRISTMAS_2026/scenes/scene_01_intro/frames_v2/frame_%04d.jpg -vf scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p -c:v libx264 -preset medium -crf 16 -profile:v high -level 4.1 -g 60 -bf 2 -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -movflags +faststart -an -metadata title=YCA Christmas 2026 - Scene 01: A Season of Joy -metadata artist=Yazz Communication Academy -metadata comment=Scene 01 review candidate v2 - picture master, audio pending /mnt/sdcard/YCA_CHRISTMAS_2026/exports/mp4/scene_01_intro_v2.mp4
+encoded: /mnt/sdcard/YCA_CHRISTMAS_2026/exports/mp4/scene_01_intro_v2.mp4
+verification: PASS
+  h264 1920x1080 30/1 fps yuv420p tv/bt709
+  360 frames, 12.000s, 29.58 MB
+contact sheet: /mnt/sdcard/YCA_CHRISTMAS_2026/exports/previews/scene_01_v2_contact_sheet.jpg
+Scene 01 v2 ready for review; Scene 02 has not been started.

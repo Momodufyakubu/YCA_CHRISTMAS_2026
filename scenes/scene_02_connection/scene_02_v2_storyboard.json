@@ -1,0 +1,48 @@
+{
+  "scene": "02",
+  "version": "v2 narrative compositions",
+  "frame_size": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "duration_audio_seconds": 13.557551,
+  "frame_count": 326,
+  "shot_boundaries": [
+    [
+      0.0,
+      1.88
+    ],
+    [
+      1.88,
+      3.07
+    ],
+    [
+      3.07,
+      4.42
+    ],
+    [
+      4.42,
+      8.57
+    ],
+    [
+      8.57,
+      10.03
+    ],
+    [
+      10.03,
+      10.67
+    ],
+    [
+      10.67,
+      11.995
+    ],
+    [
+      11.995,
+      13.557551
+    ]
+  ],
+  "timing_basis": "Observed pauses in sc_02.mp3; within-phrase semantic staging is approximate and requires playback review.",
+  "contact_sheet": "exports/previews/scene_02_v2_narrative_compositions_contact_sheet.jpg",
+  "render_seconds": 1801.11
+}

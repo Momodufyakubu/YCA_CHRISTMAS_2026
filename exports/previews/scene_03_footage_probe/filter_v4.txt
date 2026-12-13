@@ -1,0 +1,8 @@
+[0:v]trim=start=0.35:duration=1.15,setpts=PTS-STARTPTS,scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,setsar=1,fps=24,eq=contrast=1.03:saturation=0.92:brightness=-0.018,format=yuv420p,settb=AVTB[b];
+[1:v]trim=start=1.1:duration=2.65,setpts=PTS-STARTPTS,scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,setsar=1,fps=24,format=yuv420p,settb=AVTB[a];
+[b][a]xfade=transition=fade:duration=0.25:offset=0.90[vba];
+[2:v]trim=start=3.10:duration=14.0667,setpts=PTS-STARTPTS,scale=1920:1080,setsar=1,fps=24,format=yuv420p,settb=AVTB[existing];
+[vba][existing]xfade=transition=fade:duration=0.45:offset=3.10[xf];
+[xf]drawbox=x=0:y=815:w=iw:h=265:color=0x06162ae0:t=fill:enable=lt(t\,3.50),drawbox=x=150:y=816:w=1620:h=3:color=0xe3c675@0.95:t=fill:enable=lt(t\,3.50),drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf:text=CHRISTMAS 2026 DIGITAL SAFETY:fontcolor=0xf0d58c:fontsize=24:x=160:y=848:enable=lt(t\,3.45),drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf:text=AS WE CELEBRATE:fontcolor=white:fontsize=54:borderw=2:bordercolor=0x06162a:x=160:y=890:enable=between(t\,0\,1.00),drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf:text=SAFETY MATTERS:fontcolor=white:fontsize=54:borderw=2:bordercolor=0x06162a:x=160:y=890:enable=between(t\,1.10\,3.45)[caption];
+[3:v]scale=96:96,format=rgba,fade=t=out:st=3.05:d=0.4:alpha=1[logo];
+[caption][logo]overlay=x=70:y=42:enable=lt(t\,3.50),drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf:text=YAZZ COMMUNICATION ACADEMY:fontcolor=white:fontsize=29:x=188:y=73:enable=lt(t\,3.45),drawbox=x=188:y=119:w=520:h=2:color=0xe3c675@0.85:t=fill:enable=lt(t\,3.45)[outv]

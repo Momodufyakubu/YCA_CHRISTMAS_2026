@@ -1,0 +1,88 @@
+{
+  "output_mp4": "exports/mp4/Yazz_Communication_Academy_Christmas_2026_A_Secure_Christmas_A_Brighter_Tomorrow.mp4",
+  "source_mp4": "exports/mp4/YCA_Christmas_2026_complete_phase2_polish_candidate.mp4",
+  "embedded_thumbnail": "exports/thumbnails/YCA_Christmas_2026_cinematic_thumbnail.jpg",
+  "attached_pic_verified": true,
+  "full_decode_passed": true,
+  "probe": {
+    "programs": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "avg_frame_rate": "24/1",
+        "nb_frames": "1651",
+        "disposition": {
+          "default": 1,
+          "attached_pic": 0
+        },
+        "tags": {
+          "language": "eng",
+          "handler_name": "VideoHandler",
+          "vendor_id": "[0][0][0][0]",
+          "encoder": "Lavc60.31.102 libx264"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "nb_frames": "3226",
+        "disposition": {
+          "default": 1,
+          "attached_pic": 0
+        },
+        "tags": {
+          "language": "eng",
+          "handler_name": "SoundHandler",
+          "vendor_id": "[0][0][0][0]"
+        }
+      },
+      {
+        "index": 2,
+        "codec_name": "mjpeg",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "90000/1",
+        "avg_frame_rate": "0/0",
+        "disposition": {
+          "default": 0,
+          "attached_pic": 1
+        }
+      }
+    ],
+    "format": {
+      "nb_streams": 3,
+      "duration": "68.792000",
+      "size": "68637765",
+      "bit_rate": "7982063",
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "title": "A Secure Christmas, A Brighter Tomorrow \u2014 Yazz Communication Academy (Christmas 2026)",
+        "artist": "Yazz Communication Academy Ltd.",
+        "album_artist": "Yazz Communication Academy Ltd.",
+        "composer": "Cybersecurity Department, Yazz Communication Academy Ltd.",
+        "album": "Yazz Communication Academy \u2014 Christmas 2026 & New Year 2027",
+        "date": "2026-12-13",
+        "encoder": "Lavf60.16.100",
+        "comment": "Official Christmas 2026 & New Year 2027 film by Yazz Communication Academy Ltd. (YCA) Cybersecurity Department. Be Inspired \u2022 Learn Today \u2022 Lead Tomorrow.",
+        "genre": "Education / Cybersecurity Awareness / Seasonal Greetings",
+        "copyright": "Copyright 2026 Yazz Communication Academy Ltd. All rights reserved.",
+        "description": "A Secure Christmas, A Brighter Tomorrow \u2014 Yazz Communication Academy Ltd. (YCA) celebrates Christmas 2026, community connection, cybersecurity awareness, and a brighter digital future in 2027.",
+        "synopsis": "From Yazz Communication Academy Ltd. (Cybersecurity Department): Protect your passwords, think before you click, keep personal information private, and step into 2027 digitally skilled and digitally responsible. Be Inspired, Learn Today, Lead Tomorrow. See you in 2027.",
+        "keywords": "Yazz Communication Academy, YCA, Yazz Communication Academy Ltd, Cybersecurity Department, Cybersecurity Awareness, Digital Safety, A Secure Christmas A Brighter Tomorrow, Christmas 2026, New Year 2027, Be Inspired Learn Today Lead Tomorrow, Nigeria"
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "candidate": "exports/mp4/scene_05_christmas_new_year_v5_timed_lockup_review_candidate.mp4",
+  "picture_source": "scenes/scene_05_greetings/frames_v5_refined",
+  "audio_source": "exports/mp4/scene_05_christmas_new_year_v4_review_candidate.mp4",
+  "cue_layout": {
+    "09.000 s": "original YCA medallion and academy name enter",
+    "11.000 s": "BE INSPIRED \u2022 LEARN TODAY \u2022 LEAD TOMORROW enters centered beneath academy name",
+    "14.000 s": "SEE YOU IN 2027 enters beneath the held brand and motto; remains visible through scene end"
+  },
+  "original_narration": "audio/narration/sc_05.mp3 (preserved; no time stretching or edits)",
+  "audio_operation": "V4 AAC stream copied without filtering or re-encoding",
+  "decoded_audio_pcm_md5_v4": "4078370359bc6d18d83eeacbfbe276fd",
+  "decoded_audio_pcm_md5_v5": "4078370359bc6d18d83eeacbfbe276fd",
+  "decoded_audio_matches_v4": true,
+  "full_file_decode": "passed",
+  "video": {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "duration": "15.875000",
+    "nb_frames": "381"
+  },
+  "audio": {
+    "index": 1,
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "avg_frame_rate": "0/0",
+    "duration": "15.856009",
+    "nb_frames": "684"
+  },
+  "format": {
+    "duration": "15.875000",
+    "size": "8103486"
+  },
+  "encoding": "Ubuntu proot FFmpeg, H.264 High / AAC-LC"
+}

@@ -1,0 +1,84 @@
+{
+  "version": "Scene 02 V3 live-action editorial redesign",
+  "picture_silent_temp": "/data/data/com.termux/files/usr/tmp/scene02_v3/scene_02_v3_picture.mp4",
+  "frames": 326,
+  "fps": 24,
+  "picture_duration": 13.583333333333334,
+  "source_duration": 13.557551,
+  "shots": [
+    {
+      "start": 0,
+      "end": 1.875,
+      "frames": 45,
+      "source": "20260328_102829.mp4",
+      "source_seek_seconds": 810.0,
+      "spoken_idea": "AT YAZZ COMMUNICATION ACADEMY",
+      "visual": "Instructor presenting in the academy classroom; establishes the real school.",
+      "source_audio": "not used"
+    },
+    {
+      "start": 1.875,
+      "end": 3.083333,
+      "frames": 29,
+      "source": "20260328_120314.mp4",
+      "source_seek_seconds": 45.0,
+      "spoken_idea": "EVERY LESSON LEARNED",
+      "visual": "Live instructor-led lesson with YCA participants.",
+      "source_audio": "not used"
+    },
+    {
+      "start": 3.083333,
+      "end": 4.416667,
+      "frames": 32,
+      "source": "20260805_064738.mp4",
+      "source_seek_seconds": 582.0,
+      "spoken_idea": "EVERY SKILL DISCOVERED",
+      "visual": "Learners working hands-on at computers.",
+      "source_audio": "not used"
+    },
+    {
+      "start": 4.416667,
+      "end": 8.583333,
+      "frames": 100,
+      "source": "20260807_071202.mp4",
+      "source_seek_seconds": 515.0,
+      "spoken_idea": "YOUNG MINDS INSPIRED",
+      "visual": "Students and instructor in a collaborative computer class; caption continues the spoken thought.",
+      "source_audio": "not used"
+    },
+    {
+      "start": 8.583333,
+      "end": 10.666667,
+      "frames": 50,
+      "source": "20260328_105720.mp4",
+      "source_seek_seconds": 820.0,
+      "spoken_idea": "WONDERFUL PARENTS & GUARDIANS",
+      "visual": "Wide audience view representing the family and school community.",
+      "source_audio": "not used"
+    },
+    {
+      "start": 10.666667,
+      "end": 12.0,
+      "frames": 32,
+      "source": "20260328_121307.mp4",
+      "source_seek_seconds": 34.4,
+      "spoken_idea": "OUR AMAZING STUDENTS",
+      "visual": "A learner speaks to the group; vertical phone footage is presented as a deliberate portrait insert over a defocused live-action background.",
+      "source_audio": "not used"
+    },
+    {
+      "start": 12.0,
+      "end": 13.583333,
+      "frames": 38,
+      "source": "20260328_121741.jpg",
+      "source_seek_seconds": 0,
+      "spoken_idea": "THANK YOU FOR BEING PART OF OUR JOURNEY",
+      "visual": "High-resolution YCA community group photograph as the closing image.",
+      "source_audio": "not used"
+    }
+  ],
+  "contact_sheet": "exports/previews/scene_02_v3_live_action_contact_sheet.jpg",
+  "original_media_unchanged": true,
+  "source_clip_audio_used": false,
+  "shot_changes_basis": "voice pauses and narration script; exact word times not claimed"
+}

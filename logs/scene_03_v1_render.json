@@ -1,0 +1,45 @@
+{
+  "candidate": "exports/mp4/scene_03_digital_safety_v1_review_candidate.mp4",
+  "resolution": "1920x1080",
+  "fps": 24,
+  "frames": 412,
+  "picture_duration": 17.166666666666668,
+  "source_narration_duration": 17.162449,
+  "original_narration_sha256": "b392c87d8345151e4957e31233f651ed5a090c5b6c06e70121afdd1773aec21b",
+  "original_narration_modified": false,
+  "narration_stem": "audio/scene_03_v1/scene_03_v1_narration.wav",
+  "narration_pcm_direct_decode_padded_only": true,
+  "music_stem": "audio/scene_03_v1/scene_03_v1_music_piano_jazz.wav",
+  "music_source": "Scene 1 V10/V11 approved quiet piano bed, looped with 0.8s crossfade; same instrumentation/level family as Scene 2",
+  "effects_stem": "audio/scene_03_v1/scene_03_v1_effects_silence.wav",
+  "effects": "intentionally silent",
+  "first_pass_loudness": {
+    "input_i": "-14.24",
+    "input_tp": "0.00",
+    "input_lra": "2.30",
+    "input_thresh": "-24.43",
+    "output_i": "-19.95",
+    "output_tp": "-5.55",
+    "output_lra": "2.30",
+    "output_thresh": "-30.12",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.05"
+  },
+  "narration_loudness": {
+    "integrated_lufs": -15.2,
+    "true_peak_dbfs": -0.9
+  },
+  "music_loudness": {
+    "integrated_lufs": -29.7,
+    "true_peak_dbfs": -12.7
+  },
+  "effects_loudness": {
+    "integrated_lufs": -70.0,
+    "true_peak_dbfs": null
+  },
+  "final_mix_loudness": {
+    "integrated_lufs": -19.9,
+    "true_peak_dbfs": -5.8
+  },
+  "encode_command": "ffmpeg -hide_banner -nostdin -n -framerate 24 -i /mnt/sdcard/YCA_CHRISTMAS_2026/scenes/scene_03_cybersecurity/frames_v1/frame_%04d.jpg -i /mnt/sdcard/YCA_CHRISTMAS_2026/audio/scene_03_v1/scene_03_v1_narration.wav -i /mnt/sdcard/YCA_CHRISTMAS_2026/audio/scene_03_v1/scene_03_v1_music_piano_jazz.wav -i /mnt/sdcard/YCA_CHRISTMAS_2026/audio/scene_03_v1/scene_03_v1_effects_silence.wav -filter_complex [1:a]asplit=2[voice][key];[2:a][key]sidechaincompress=threshold=0.12:ratio=2:attack=30:release=750:knee=8:makeup=1[duck];[3:a]anull[fx];[voice][duck][fx]amix=inputs=3:duration=shortest:weights=1 1 1:normalize=0,alimiter=limit=0.88:attack=5:release=100:latency=1[mix];[mix]loudnorm=I=-20:TP=-1.5:LRA=11:measured_I=-14.24:measured_TP=0.00:measured_LRA=2.30:measured_thresh=-24.43:offset=-0.05:linear=true:print_format=json[out] -map 0:v:0 -map [out] -frames:v 412 -vf scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p -c:v libx264 -preset medium -crf 17 -profile:v high -level 4.1 -g 48 -bf 2 -pix_fmt yuv420p -color_primaries bt709 -color_trc bt709 -colorspace bt709 -color_range tv -c:a aac -b:a 192k -ar 44100 -movflags +faststart -metadata title=YCA Christmas 2026 - Scene 03 A Gift of Digital Safety Review Candidate -metadata artist=Yazz Communication Academy Ltd. /mnt/sdcard/YCA_CHRISTMAS_2026/exports/mp4/scene_03_digital_safety_v1_review_candidate.mp4"
+}

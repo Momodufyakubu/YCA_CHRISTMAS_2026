@@ -1,0 +1,33 @@
+{
+  "candidate": "exports/mp4/scene_04_new_year_v2_review_candidate.mp4",
+  "source_mp3_sha256": "a7569c95671867d34419415b3d3a33394cac6cd9660d90c053e3f7099ad2659d",
+  "source_mp3_unchanged": true,
+  "video": {
+    "codec": "h264",
+    "width": 1920,
+    "height": 1080,
+    "fps": "24/1",
+    "frames": 293,
+    "duration_seconds": 12.208333
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": 44100,
+    "channels": 2,
+    "duration_seconds": 12.199002,
+    "packets": 527
+  },
+  "packet_gaps_above_1_5ms": {
+    "video": 0,
+    "audio": 0
+  },
+  "full_decode": "passed",
+  "mix_loudness_lufs": -19.7,
+  "mix_true_peak_dbfs": -5.5,
+  "narration_pcm_prefix_matches_direct_source_decode": true,
+  "render_environment": {
+    "frames": "Termux Pillow",
+    "encode_mux": "Ubuntu proot FFmpeg",
+    "probe": "Ubuntu proot FFprobe"
+  }
+}

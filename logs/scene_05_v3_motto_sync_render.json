@@ -1,0 +1,11 @@
+{
+  "candidate": "exports/mp4/scene_05_christmas_new_year_v3_review_candidate.mp4",
+  "source": "exports/mp4/scene_05_christmas_new_year_v2_review_candidate.mp4",
+  "correction": "Held clean frame 301 (12.541667 s) through frames 302\u2013308 (12.583333\u201312.833333 s); resumed original transition at frame 309 (12.875 s).",
+  "total_frames": 381,
+  "fps": 24,
+  "picture_only_change": true,
+  "audio": "AAC stream copied bit for bit from V2; narration and music are unchanged.",
+  "original_narration_sha256": "0f8ba9b32ce695b4b463104c21715d516c4492e786bcf76b95c4a939420b7f52",
+  "encoding": "Ubuntu proot FFmpeg H.264; V2 AAC copied without re-encoding"
+}

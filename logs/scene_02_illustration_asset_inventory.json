@@ -1,0 +1,374 @@
+[
+  {
+    "file": "assets/illustrations/20260328_102435.mp4",
+    "bytes": 200845904,
+    "duration": 197.499322,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "8887500/296249",
+        "pix_fmt": "yuv420p",
+        "nb_frames": "5925"
+      }
+    ],
+    "audio_streams": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo"
+      }
+    ]
+  },
+  {
+    "file": "assets/illustrations/20260328_102829.mp4",
+    "bytes": 721317122,
+    "duration": 1635.247622,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "441585000/14717153",
+        "pix_fmt": "yuv420p",
+        "nb_frames": "49065"
+      }
+    ],
+    "audio_streams": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo"
+      }
+    ]
+  },
+  {
+    "file": "assets/illustrations/20260328_105720.mp4",
+    "bytes": 632985076,
+    "duration": 1659.124967,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "1493940000/49773749",
+        "pix_fmt": "yuv420p",
+        "nb_frames": "49798"
+      }
+    ],
+    "audio_streams": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo"
+      }
+    ]
+  },
+  {
+    "file": "assets/illustrations/20260328_111331.jpg",
+    "bytes": 1694638,
+    "duration": 0.04,
+    "container": "image2",
+    "video_streams": [
+      {
+        "codec_name": "mjpeg",
+        "width": 4000,
+        "height": 2252,
+        "r_frame_rate": "25/1",
+        "avg_frame_rate": "25/1",
+        "pix_fmt": "yuvj420p",
+        "nb_frames": null
+      }
+    ],
+    "audio_streams": []
+  },
+  {
+    "file": "assets/illustrations/20260328_120300.jpg",
+    "bytes": 726016,
+    "duration": 0.04,
+    "container": "image2",
+    "video_streams": [
+      {
+        "codec_name": "mjpeg",
+        "width": 4000,
+        "height": 3000,
+        "r_frame_rate": "25/1",
+        "avg_frame_rate": "25/1",
+        "pix_fmt": "yuvj420p",
+        "nb_frames": null
+      }
+    ],
+    "audio_streams": []
+  },
+  {
+    "file": "assets/illustrations/20260328_120309.jpg",
+    "bytes": 1206387,
+    "duration": 0.04,
+    "container": "image2",
+    "video_streams": [
+      {
+        "codec_name": "mjpeg",
+        "width": 4000,
+        "height": 3000,
+        "r_frame_rate": "25/1",
+        "avg_frame_rate": "25/1",
+        "pix_fmt": "yuvj420p",
+        "nb_frames": null
+      }
+    ],
+    "audio_streams": []
+  },
+  {
+    "file": "assets/illustrations/20260328_120314.mp4",
+    "bytes": 45996938,
+    "duration": 95.535541,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "257850000/8597167",
+        "pix_fmt": "yuv420p",
+        "nb_frames": "2865"
+      }
+    ],
+    "audio_streams": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo"
+      }
+    ]
+  },
+  {
+    "file": "assets/illustrations/20260328_120814.mp4",
+    "bytes": 7713876,
+    "duration": 10.9427,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "817500/27319",
+        "pix_fmt": "yuv420p",
+        "nb_frames": "327"
+      }
+    ],
+    "audio_streams": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo"
+      }
+    ]
+  },
+  {
+    "file": "assets/illustrations/20260328_121307.mp4",
+    "bytes": 41661475,
+    "duration": 68.713611,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "30000/1001",
+        "avg_frame_rate": "11593125/386446",
+        "pix_fmt": "yuv420p",
+        "nb_frames": "2061"
+      }
+    ],
+    "audio_streams": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo"
+      }
+    ]
+  },
+  {
+    "file": "assets/illustrations/20260328_121721.mp4",
+    "bytes": 24067931,
+    "duration": 26.283933,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "11715000/393791",
+        "pix_fmt": "yuv420p",
+        "nb_frames": "781"
+      }
+    ],
+    "audio_streams": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo"
+      }
+    ]
+  },
+  {
+    "file": "assets/illustrations/20260328_121741.jpg",
+    "bytes": 3188429,
+    "duration": 0.04,
+    "container": "image2",
+    "video_streams": [
+      {
+        "codec_name": "mjpeg",
+        "width": 4000,
+        "height": 2252,
+        "r_frame_rate": "25/1",
+        "avg_frame_rate": "25/1",
+        "pix_fmt": "yuvj420p",
+        "nb_frames": null
+      }
+    ],
+    "audio_streams": []
+  },
+  {
+    "file": "assets/illustrations/20260410_105427.mp4",
+    "bytes": 54228778,
+    "duration": 91.313833,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "198000/6601",
+        "pix_fmt": "yuv420p",
+        "nb_frames": "2739"
+      }
+    ],
+    "audio_streams": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo"
+      }
+    ]
+  },
+  {
+    "file": "assets/illustrations/20260410_213836.mp4",
+    "bytes": 276000078,
+    "duration": 260.459644,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "21555000/732527",
+        "pix_fmt": "yuv420p",
+        "nb_frames": "7664"
+      }
+    ],
+    "audio_streams": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo"
+      }
+    ]
+  },
+  {
+    "file": "assets/illustrations/20260805_064738.mp4",
+    "bytes": 316094498,
+    "duration": 717.961011,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "1938780000/64616491",
+        "pix_fmt": "yuv420p",
+        "nb_frames": "21542"
+      }
+    ],
+    "audio_streams": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo"
+      }
+    ]
+  },
+  {
+    "file": "assets/illustrations/20260807_071202.mp4",
+    "bytes": 304877841,
+    "duration": 643.549356,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "120/1",
+        "avg_frame_rate": "868635000/28959721",
+        "pix_fmt": "yuv420p",
+        "nb_frames": "19303"
+      }
+    ],
+    "audio_streams": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo"
+      }
+    ]
+  },
+  {
+    "file": "assets/illustrations/20260817_135437.mp4",
+    "bytes": 159073587,
+    "duration": 222.300422,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "120/1",
+        "avg_frame_rate": "199950000/6669013",
+        "pix_fmt": "yuv420p",
+        "nb_frames": "6665"
+      }
+    ],
+    "audio_streams": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo"
+      }
+    ]
+  }
+]

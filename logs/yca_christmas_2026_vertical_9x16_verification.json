@@ -1,0 +1,75 @@
+{
+  "output_mp4": "exports/mp4/Yazz_Communication_Academy_Christmas_2026_9x16_Vertical.mp4",
+  "vertical_cover": "exports/thumbnails/YCA_Christmas_2026_vertical_thumbnail_9x16.jpg",
+  "preview_frame": "exports/previews/vertical_9x16_frame_check.jpg",
+  "full_decode_passed": true,
+  "probe": {
+    "programs": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "24/1",
+        "avg_frame_rate": "24/1",
+        "nb_frames": "1651",
+        "disposition": {
+          "default": 1,
+          "attached_pic": 0
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "nb_frames": "3226",
+        "disposition": {
+          "default": 1,
+          "attached_pic": 0
+        }
+      },
+      {
+        "index": 2,
+        "codec_name": "mjpeg",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "90000/1",
+        "avg_frame_rate": "0/0",
+        "disposition": {
+          "default": 0,
+          "attached_pic": 1
+        }
+      }
+    ],
+    "format": {
+      "nb_streams": 3,
+      "duration": "68.792000",
+      "size": "28014489",
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "title": "A Secure Christmas, A Brighter Tomorrow (9:16 Vertical) \u2014 Yazz Communication Academy",
+        "artist": "Yazz Communication Academy Ltd.",
+        "album_artist": "Yazz Communication Academy Ltd.",
+        "composer": "Cybersecurity Department, Yazz Communication Academy Ltd.",
+        "album": "YCA Christmas 2026 & New Year 2027 (Social Vertical)",
+        "date": "2026-12-13",
+        "encoder": "Lavf60.16.100",
+        "comment": "Vertical 9:16 Reels/TikTok/Shorts/WhatsApp Status edition by Yazz Communication Academy Ltd. Be Inspired \u2022 Learn Today \u2022 Lead Tomorrow.",
+        "genre": "Education / Cybersecurity Awareness / Seasonal Greetings",
+        "copyright": "Copyright 2026 Yazz Communication Academy Ltd. All rights reserved.",
+        "description": "A Secure Christmas, A Brighter Tomorrow \u2014 9:16 mobile edition by Yazz Communication Academy Ltd. (Cybersecurity Department).",
+        "synopsis": "From Yazz Communication Academy Ltd. (Cybersecurity Department): Protect your passwords, think before you click, keep personal information private, and step into 2027 digitally skilled and digitally responsible. Be Inspired, Learn Today, Lead Tomorrow. See you in 2027.",
+        "keywords": "Yazz Communication Academy, YCA, TikTok, Instagram Reels, YouTube Shorts, WhatsApp Status, Cybersecurity Awareness, Christmas 2026, New Year 2027"
+      }
+    }
+  }
+}

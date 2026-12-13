@@ -1,0 +1,47 @@
+{
+  "candidate": "exports/mp4/scene_05_christmas_new_year_v4_review_candidate.mp4",
+  "resolution": "1920x1080",
+  "fps": 24,
+  "frames": 381,
+  "picture_duration_seconds": 15.875,
+  "measured_source_narration_duration_seconds": 15.856327,
+  "original_narration_sha256": "0f8ba9b32ce695b4b463104c21715d516c4492e786bcf76b95c4a939420b7f52",
+  "original_narration_modified": false,
+  "narration_stem": "audio/scene_05_v2/scene_05_v2_narration.wav",
+  "music_stem": "audio/scene_05_v2/scene_05_v2_music_piano_jazz.wav",
+  "music_source": "Same soft piano bed carried through from prior scenes; loop crossfaded with opening/closing fades; no added effects",
+  "effects_stem": "audio/scene_05_v2/scene_05_v2_effects_silence.wav",
+  "effects": "intentionally silent",
+  "first_pass_loudness": {
+    "input_i": "-14.09",
+    "input_tp": "-0.00",
+    "input_lra": "2.20",
+    "input_thresh": "-24.35",
+    "output_i": "-20.73",
+    "output_tp": "-6.73",
+    "output_lra": "2.70",
+    "output_thresh": "-30.98",
+    "normalization_type": "dynamic",
+    "target_offset": "0.73"
+  },
+  "narration_loudness": {
+    "integrated_lufs": -15.2,
+    "true_peak_dbfs": -1.0
+  },
+  "music_loudness": {
+    "integrated_lufs": -29.8,
+    "true_peak_dbfs": -12.7
+  },
+  "effects_loudness": {
+    "integrated_lufs": -70.0,
+    "true_peak_dbfs": null
+  },
+  "final_mix_loudness": {
+    "integrated_lufs": -20.0,
+    "true_peak_dbfs": -6.0
+  },
+  "encoding": "Ubuntu proot FFmpeg H.264/AAC",
+  "frames_generated_with": "Termux Python/Pillow",
+  "picture_revision": "Opening caption panel fitted to full line; academy logo enlarged to 470 px inside the 570 px circle, title moved below circle; motto hold extended.",
+  "audio_revision": "No change; reuses verified Scene 5 V2 stems."
+}

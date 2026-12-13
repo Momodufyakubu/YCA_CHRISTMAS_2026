@@ -1,0 +1,54 @@
+{
+  "mp4": "exports/mp4/YCA_Christmas_2026_complete_phase2_polish_candidate.mp4",
+  "gif": "exports/gif/YCA_Christmas_2026_phase2_highlight.gif",
+  "gif_bytes": 19744948,
+  "probe": {
+    "programs": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "avg_frame_rate": "24/1",
+        "duration": "68.791667",
+        "nb_read_frames": "1651"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "duration": "68.792000",
+        "nb_read_frames": "3225"
+      }
+    ],
+    "format": {
+      "duration": "68.792000",
+      "size": "67832175",
+      "bit_rate": "7888379"
+    }
+  },
+  "full_decode_passed": true,
+  "video_packets": 1651,
+  "audio_packets": 3226,
+  "max_video_pts_step_sec": 0.041667,
+  "max_audio_pts_step_sec": 0.021334,
+  "loudness_final_mp4": {
+    "integrated_lufs": -17.5,
+    "lra_lu": 2.7,
+    "true_peak_dbtp": -2.9
+  },
+  "narration_sha256": {
+    "sc_01.mp3": "0344e63ce16d99fd8cf3528877eea2712e7b4ccc2275f5191014264a1d1e85c0",
+    "sc_02.mp3": "05d2212ea74f5e264032ba18580f287065d66d1ab4e526b8f151671c6fdf2bf2",
+    "sc_03.mp3": "b392c87d8345151e4957e31233f651ed5a090c5b6c06e70121afdd1773aec21b",
+    "sc_04.mp3": "a7569c95671867d34419415b3d3a33394cac6cd9660d90c053e3f7099ad2659d",
+    "sc_05.mp3": "0f8ba9b32ce695b4b463104c21715d516c4492e786bcf76b95c4a939420b7f52"
+  }
+}

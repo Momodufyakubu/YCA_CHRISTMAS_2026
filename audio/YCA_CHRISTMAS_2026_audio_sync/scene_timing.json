@@ -1,0 +1,132 @@
+{
+  "project": "Yazz Communication Academy Christmas 2026",
+  "title": "A Secure Christmas, A Brighter Tomorrow",
+  "total_duration_seconds": 68.728164,
+  "frame_rate_fps": 24,
+  "resolution": "1920x1080",
+  "timing_type": "scene durations measured from the existing MP3 files with Ubuntu FFprobe; sentence-level subtitle timing remains estimated and requires playback review",
+  "audio_note": "Original MP3 files are joined in order with no added gaps and are not modified. Durations are FFprobe format durations rounded to microsecond display precision.",
+  "audio_files": [
+    {
+      "file": "audio/narration/sc_01.mp3",
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "duration_seconds": 9.952653,
+      "format": "MP3",
+      "duration_source": "Ubuntu FFprobe format.duration"
+    },
+    {
+      "file": "audio/narration/sc_02.mp3",
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "duration_seconds": 13.557551,
+      "format": "MP3",
+      "duration_source": "Ubuntu FFprobe format.duration"
+    },
+    {
+      "file": "audio/narration/sc_03.mp3",
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "duration_seconds": 17.162449,
+      "format": "MP3",
+      "duration_source": "Ubuntu FFprobe format.duration"
+    },
+    {
+      "file": "audio/narration/sc_04.mp3",
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "duration_seconds": 12.199184,
+      "format": "MP3",
+      "duration_source": "Ubuntu FFprobe format.duration"
+    },
+    {
+      "file": "audio/narration/sc_05.mp3",
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "duration_seconds": 15.856327,
+      "format": "MP3",
+      "duration_source": "Ubuntu FFprobe format.duration"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_01_intro",
+      "file": "audio/narration/sc_01.mp3",
+      "title": "The Season of Joy",
+      "duration": 9.952653,
+      "narration": [
+        "Once again, the season of love, joy and giving is upon us.",
+        "A time to reflect on how far we've come, celebrate our achievements, and appreciate the people who make our journey meaningful."
+      ],
+      "visual_direction": "Open on a deep navy Christmas atmosphere. Introduce gentle snowfall, warm gold light, a glowing star and elegant festive particles. Reveal YCA branding with a premium cinematic feel.",
+      "start": 0.0,
+      "end": 9.952653
+    },
+    {
+      "id": "scene_02_connection",
+      "file": "audio/narration/sc_02.mp3",
+      "title": "Connecting Hearts",
+      "duration": 13.557551,
+      "narration": [
+        "At Yazz Communication Academy, every lesson learned, every skill discovered, and every young mind inspired represents another step towards a brighter future.",
+        "To our wonderful parents, guardians and amazing students, thank you for being part of our journey."
+      ],
+      "visual_direction": "Show connected learners, families and educators through tasteful digital connection lines, glowing nodes and warm human-centred imagery. Keep the school identity clear and dignified.",
+      "start": 9.952653,
+      "end": 23.510204
+    },
+    {
+      "id": "scene_03_cybersecurity",
+      "file": "audio/narration/sc_03.mp3",
+      "title": "A Gift of Digital Safety",
+      "narration": [
+        "As we celebrate, let us remember that safety matters, both offline and online.",
+        "Protect your passwords. Think before you click.",
+        "Keep your personal information private. And never trust every message or link you receive.",
+        "Because in a connected world, being digitally skilled also means being digitally responsible."
+      ],
+      "visual_direction": "Present friendly, reassuring cybersecurity visuals: a shield, password lock, careful link-checking, privacy symbol and secure connected devices. Avoid threat imagery or operational hacking visuals.",
+      "start": 23.510204,
+      "duration": 17.162449,
+      "end": 40.672653
+    },
+    {
+      "id": "scene_04_new_year",
+      "file": "audio/narration/sc_04.mp3",
+      "title": "A New Digital Future",
+      "narration": [
+        "As we look towards 2027, may we continue to learn, innovate, create and lead.",
+        "May the new year bring fresh opportunities, greater achievements, stronger partnerships and countless reasons to smile."
+      ],
+      "visual_direction": "Transition from Christmas blue and gold into a hopeful 2027 horizon. Use elegant light trails, subtle digital motifs and a forward-moving sense of optimism.",
+      "duration": 12.199184,
+      "start": 40.672653,
+      "end": 52.871837
+    },
+    {
+      "id": "scene_05_greetings",
+      "file": "audio/narration/sc_05.mp3",
+      "title": "Christmas and New Year Greetings",
+      "narration": [
+        "From all of us at Yazz Communication Academy, we wish you and your families a Merry Christmas and a prosperous New Year!",
+        "Stay inspired. Stay curious. Stay safe.",
+        "Yazz Communication Academy.",
+        "Be Inspired, Learn Today, Lead Tomorrow. See you in 2027!"
+      ],
+      "visual_direction": "Deliver a premium final greeting. Preserve the original YCA logo exactly, then show the full academy name, motto and 2027 greeting. Finish with a clean, warm festive end card.",
+      "duration": 15.856327,
+      "start": 52.871837,
+      "end": 68.728164
+    }
+  ],
+  "container": "MP4",
+  "video_codec": "H.264",
+  "audio_codec": "AAC",
+  "measurement": {
+    "tool": "Ubuntu proot FFprobe",
+    "version": "6.1.1-3ubuntu5",
+    "date": "2026-12-12",
+    "source_directory": "audio/narration",
+    "boundary_method": "cumulative sum of measured file durations, with no added gaps"
+  }
+}
