@@ -1,0 +1,55 @@
+name: Deploy YCA Christmas 2026 to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Assemble static site bundle
+        run: |
+          mkdir -p _site/exports/web _site/exports/mp4 _site/exports/thumbnails _site/assets/fonts
+          touch _site/.nojekyll
+          cp index.html _site/
+          cp exports/web/yca_christmas_2026_video_page.html exports/web/yca_christmas_2026.vtt _site/exports/web/
+          cp exports/mp4/Yazz_Communication_Academy_Christmas_2026_A_Secure_Christmas_A_Brighter_Tomorrow.mp4 \
+             exports/mp4/Yazz_Communication_Academy_Christmas_2026_9x16_Vertical.mp4 _site/exports/mp4/
+          cp exports/thumbnails/YCA_Christmas_2026_cinematic_thumbnail.jpg \
+             exports/thumbnails/YCA_Christmas_2026_vertical_thumbnail_9x16.jpg _site/exports/thumbnails/
+          cp assets/fonts/Cinzel-600.ttf \
+             assets/fonts/Cinzel-700.ttf \
+             assets/fonts/CormorantGaramond-400-Italic.ttf \
+             assets/fonts/Montserrat-400.ttf \
+             assets/fonts/Montserrat-500.ttf \
+             assets/fonts/Montserrat-600.ttf _site/assets/fonts/
+          ls -lh _site _site/exports/web _site/exports/mp4
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
