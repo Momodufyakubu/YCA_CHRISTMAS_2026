@@ -14,7 +14,7 @@ from __future__ import annotations
 import base64
 from pathlib import Path
 
-ROOT = Path("/storage/emulated/0/YCA_CHRISTMAS_2026")
+ROOT = Path(__file__).resolve().parent.parent
 LOGO_PATH = ROOT / "assets" / "logo" / "yca_logo.png"
 OUT_HTML = ROOT / "exports" / "web" / "yca_christmas_2026_video_page.html"
 
@@ -29,32 +29,33 @@ def build_html() -> str:
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>A Secure Christmas, A Brighter Tomorrow | Yazz Communication Academy Ltd.</title>
-  <meta name="description" content="Official interactive Christmas 2026 &amp; New Year 2027 experience from Yazz Communication Academy Ltd. (Cybersecurity Department): watch the film, jump between chapters, test your digital safety skills, and earn your YCA 2027 Digital Safety Badge." />
-  <meta name="keywords" content="Yazz Communication Academy, YCA, yca-abuja.com, Cybersecurity Department, Digital Safety, Cybersecurity Awareness, A Secure Christmas A Brighter Tomorrow, Christmas 2026, New Year 2027, Abuja, Nigeria" />
+  <meta name="description" content="Merry Christmas 2026 &amp; Happy New Year 2027 from Yazz Communication Academy Ltd. Watch 'A Secure Christmas, A Brighter Tomorrow' and earn your 2027 Digital Safety Certificate." />
+  <meta name="keywords" content="Yazz Communication Academy, YCA, Cybersecurity Department, Digital Safety, Cybersecurity Awareness, A Secure Christmas A Brighter Tomorrow, Christmas 2026, New Year 2027, Abuja, Nigeria" />
   <meta name="author" content="Yazz Communication Academy Ltd." />
   <meta name="robots" content="index, follow, max-video-preview:-1, max-image-preview:large" />
   <meta name="theme-color" content="#030d1e" />
+  <link rel="canonical" href="https://momodufyakubu.github.io/YCA_CHRISTMAS_2026/exports/web/yca_christmas_2026_video_page.html" />
   <link rel="icon" type="image/png" href="__LOGO_DATA_URI__" />
 
   <!-- Open Graph / Facebook / LinkedIn / WhatsApp Preview -->
   <meta property="og:site_name" content="Yazz Communication Academy" />
-  <meta property="og:type" content="video.other" />
+  <meta property="og:type" content="website" />
   <meta property="og:url" content="https://momodufyakubu.github.io/YCA_CHRISTMAS_2026/exports/web/yca_christmas_2026_video_page.html" />
-  <meta property="og:title" content="A Secure Christmas, A Brighter Tomorrow — Yazz Communication Academy (2026)" />
-  <meta property="og:description" content="Merry Christmas 2026 &amp; Happy New Year 2027 from Yazz Communication Academy Ltd. Watch the film and earn your 2027 Digital Safety Badge!" />
-  <meta property="og:image" content="https://momodufyakubu.github.io/YCA_CHRISTMAS_2026/exports/thumbnails/YCA_Christmas_2026_cinematic_thumbnail.jpg" />
-  <meta property="og:image:width" content="1920" />
-  <meta property="og:image:height" content="1080" />
-  <meta property="og:video" content="https://momodufyakubu.github.io/YCA_CHRISTMAS_2026/exports/mp4/Yazz_Communication_Academy_Christmas_2026_A_Secure_Christmas_A_Brighter_Tomorrow.mp4" />
-  <meta property="og:video:type" content="video/mp4" />
-  <meta property="og:video:width" content="1920" />
-  <meta property="og:video:height" content="1080" />
+  <meta property="og:title" content="A Secure Christmas, A Brighter Tomorrow — Yazz Communication Academy Ltd." />
+  <meta property="og:description" content="Merry Christmas 2026 &amp; Happy New Year 2027 from Yazz Communication Academy Ltd. Watch 'A Secure Christmas, A Brighter Tomorrow' and earn your 2027 Digital Safety Certificate." />
+  <meta property="og:image" content="https://momodufyakubu.github.io/YCA_CHRISTMAS_2026/exports/thumbnails/YCA_Christmas_2026_header_preview.jpg" />
+  <meta property="og:image:secure_url" content="https://momodufyakubu.github.io/YCA_CHRISTMAS_2026/exports/thumbnails/YCA_Christmas_2026_header_preview.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Yazz Communication Academy Ltd. — Merry Christmas 2026 &amp; Happy New Year 2027 Header Preview" />
 
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="A Secure Christmas, A Brighter Tomorrow — Yazz Communication Academy" />
-  <meta name="twitter:description" content="Christmas 2026 &amp; New Year 2027 Cybersecurity Awareness &amp; Interactive Digital Safety Challenge by Yazz Communication Academy Ltd." />
-  <meta name="twitter:image" content="https://momodufyakubu.github.io/YCA_CHRISTMAS_2026/exports/thumbnails/YCA_Christmas_2026_cinematic_thumbnail.jpg" />
+  <meta name="twitter:title" content="A Secure Christmas, A Brighter Tomorrow — Yazz Communication Academy Ltd." />
+  <meta name="twitter:description" content="Merry Christmas 2026 &amp; Happy New Year 2027 from Yazz Communication Academy Ltd. Watch 'A Secure Christmas, A Brighter Tomorrow' and earn your 2027 Digital Safety Certificate." />
+  <meta name="twitter:image" content="https://momodufyakubu.github.io/YCA_CHRISTMAS_2026/exports/thumbnails/YCA_Christmas_2026_header_preview.jpg" />
+  <meta name="twitter:image:alt" content="Yazz Communication Academy Ltd. — Merry Christmas 2026 &amp; Happy New Year 2027 Header Preview" />
 
   <!-- Google / Bing Rich Video Search Structured Data -->
   <script type="application/ld+json">
@@ -767,6 +768,181 @@ def build_html() -> str:
     }
     .toast.show { opacity: 1; transform: translateY(0); }
 
+    /* Festive Share Modal */
+    .share-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      background: rgba(2, 8, 21, 0.78);
+      backdrop-filter: blur(8px);
+    }
+    .share-backdrop.open { display: flex; }
+
+    .share-dialog {
+      width: 100%;
+      max-width: 520px;
+      max-height: calc(100vh - 24px);
+      overflow-y: auto;
+      border-radius: 20px;
+      padding: 18px;
+      background: linear-gradient(170deg, rgba(10, 32, 68, 0.98) 0%, rgba(4, 14, 32, 0.99) 100%);
+      border: 1px solid rgba(229, 193, 113, 0.5);
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(255, 230, 163, 0.08);
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      animation: shareIn 0.18s ease-out;
+    }
+    @keyframes shareIn {
+      from { opacity: 0; transform: translateY(8px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .share-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .share-head h2 {
+      margin: 0;
+      font-family: "YCA Cinzel", Georgia, serif;
+      font-size: 18px;
+      color: var(--gold-bright);
+      letter-spacing: 0.02em;
+    }
+    .share-head p {
+      margin: 2px 0 0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .share-close {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 1px solid rgba(229, 193, 113, 0.36);
+      background: rgba(6, 20, 44, 0.85);
+      color: var(--ivory);
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      transition: all 0.16s ease;
+    }
+    .share-close:hover { border-color: var(--gold-bright); color: var(--gold-bright); }
+
+    .share-preview-card {
+      border-radius: 14px;
+      overflow: hidden;
+      background: rgba(3, 12, 28, 0.92);
+      border: 1px solid rgba(229, 193, 113, 0.32);
+    }
+    .share-preview-card img {
+      width: 100%;
+      aspect-ratio: 1200 / 630;
+      object-fit: cover;
+      display: block;
+      background: #041128;
+    }
+    .share-preview-meta {
+      padding: 10px 12px;
+      border-top: 1px solid rgba(229, 193, 113, 0.18);
+    }
+    .share-preview-domain {
+      font-size: 10.5px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 2px;
+    }
+    .share-preview-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ivory);
+      margin-bottom: 3px;
+    }
+    .share-preview-desc {
+      font-size: 11.5px;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+
+    .share-msg-box {
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: rgba(5, 19, 44, 0.88);
+      border: 1px dashed rgba(229, 193, 113, 0.42);
+      font-size: 12px;
+      color: var(--ice);
+      line-height: 1.48;
+      word-break: break-word;
+      user-select: all;
+    }
+
+    .share-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+    .share-action-btn {
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 10px;
+      border-radius: 11px;
+      font-size: 12px;
+      font-weight: 600;
+      font-family: inherit;
+      color: var(--ivory);
+      background: rgba(8, 28, 60, 0.9);
+      border: 1px solid rgba(229, 193, 113, 0.34);
+      cursor: pointer;
+      transition: all 0.16s ease;
+      white-space: nowrap;
+    }
+    .share-action-btn:hover {
+      border-color: var(--gold-bright);
+      background: rgba(229, 193, 113, 0.16);
+      color: var(--gold-bright);
+    }
+    .share-action-btn.wa {
+      grid-column: span 3;
+      background: linear-gradient(135deg, #1b7e58 0%, #135c40 100%);
+      border-color: rgba(127, 214, 177, 0.65);
+      color: #fff;
+    }
+    .share-action-btn.wa:hover {
+      background: linear-gradient(135deg, #219367 0%, #176c4b 100%);
+      color: #fff;
+    }
+    .share-action-btn.copy {
+      background: linear-gradient(180deg, #ebd08c 0%, #c89b44 100%);
+      color: #061326;
+      border-color: var(--gold-bright);
+    }
+    .share-action-btn.copy:hover {
+      filter: brightness(1.06);
+      color: #061326;
+    }
+    .share-action-btn.native {
+      grid-column: 1 / -1;
+    }
+
+    @media (max-width: 600px) {
+      .share-grid { grid-template-columns: repeat(2, 1fr); }
+      .share-action-btn.wa,
+      .share-action-btn.copy,
+      .share-action-btn.native { grid-column: 1 / -1; }
+    }
+
     @media (max-width: 600px) {
       .app-shell { padding: 10px 10px 18px; gap: 10px; }
       .masthead { padding: 10px 12px; }
@@ -1062,13 +1238,47 @@ def build_html() -> str:
 
   <div class="toast" id="toast" role="status"></div>
 
+  <div class="share-backdrop" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareModalTitle">
+    <div class="share-dialog">
+      <div class="share-head">
+        <div>
+          <h2 id="shareModalTitle">Share Holiday Wishes</h2>
+          <p>Preview card &amp; drafted greeting ready for WhatsApp and social media</p>
+        </div>
+        <button class="share-close" id="closeShareModalBtn" type="button" aria-label="Close share dialog">&times;</button>
+      </div>
+
+      <div class="share-preview-card">
+        <img src="../thumbnails/YCA_Christmas_2026_header_preview.jpg" alt="YCA Christmas 2026 Header Preview Snapshot" />
+        <div class="share-preview-meta">
+          <div class="share-preview-domain">momodufyakubu.github.io</div>
+          <div class="share-preview-title">A Secure Christmas, A Brighter Tomorrow — Yazz Communication Academy Ltd.</div>
+          <div class="share-preview-desc">Merry Christmas 2026 &amp; Happy New Year 2027 from Yazz Communication Academy Ltd. Watch 'A Secure Christmas, A Brighter Tomorrow' and earn your 2027 Digital Safety Certificate.</div>
+        </div>
+      </div>
+
+      <div class="share-msg-box" id="shareMsgPreview"></div>
+
+      <div class="share-grid">
+        <a class="share-action-btn wa" id="shareWaLink" href="#" target="_blank" rel="noopener">Share on WhatsApp</a>
+        <button class="share-action-btn copy" id="copyShareBtn" type="button">Copy Message</button>
+        <a class="share-action-btn" id="shareXLink" href="#" target="_blank" rel="noopener">Share on X</a>
+        <a class="share-action-btn" id="shareFbLink" href="#" target="_blank" rel="noopener">Facebook</a>
+        <a class="share-action-btn" id="shareLiLink" href="#" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="share-action-btn" id="shareTgLink" href="#" target="_blank" rel="noopener">Telegram</a>
+        <button class="share-action-btn native" id="nativeShareBtn" type="button" style="display:none;">More Apps (Device Share Sheet)...</button>
+      </div>
+    </div>
+  </div>
+
   <script>
     const YCA_CONFIG = {
       schoolName: "Yazz Communication Academy Ltd.",
       whatsappNumber: "2349079869903",
       email: "services@yca-abuja.com",
       websiteUrl: "https://yca-abuja.com",
-      defaultGreeting: "Merry Christmas 2026 & Happy New Year 2027 from Yazz Communication Academy Ltd. (https://yca-abuja.com)! Watch 'A Secure Christmas, A Brighter Tomorrow' and earn your 2027 Digital Safety Certificate:"
+      shareUrl: "https://momodufyakubu.github.io/YCA_CHRISTMAS_2026/exports/web/yca_christmas_2026_video_page.html",
+      defaultGreeting: "Merry Christmas 2026 & Happy New Year 2027 from Yazz Communication Academy Ltd. Watch 'A Secure Christmas, A Brighter Tomorrow' and earn your 2027 Digital Safety Certificate:"
     };
 
     const VIDEO_FORMATS = {
@@ -1450,7 +1660,8 @@ def build_html() -> str:
 
     document.getElementById("backToQuizBtn").onclick = () => { currentStep = 2; renderStep(); };
 
-    const shareText = encodeURIComponent(`${YCA_CONFIG.defaultGreeting} ${window.location.href}`);
+    const fullShareMessage = `${YCA_CONFIG.defaultGreeting} ${YCA_CONFIG.shareUrl}`;
+    const shareText = encodeURIComponent(fullShareMessage);
     document.getElementById("waBtn").href = `https://wa.me/${YCA_CONFIG.whatsappNumber}?text=${encodeURIComponent("Hello Yazz Communication Academy! Merry Christmas 2026 — I watched 'A Secure Christmas, A Brighter Tomorrow' and would love to learn more about your 2027 programs.")}`;
     document.getElementById("webBtn").href = YCA_CONFIG.websiteUrl;
 
@@ -1459,19 +1670,63 @@ def build_html() -> str:
       showToast("Merry Christmas 2026 & Happy New Year 2027 from YCA!");
     };
 
-    document.getElementById("shareBtn").onclick = async () => {
-      window.triggerFestiveBurst();
-      if (navigator.share) {
+    const shareModal = document.getElementById("shareModal");
+    const shareMsgPreview = document.getElementById("shareMsgPreview");
+    const nativeShareBtn = document.getElementById("nativeShareBtn");
+
+    shareMsgPreview.textContent = fullShareMessage;
+    document.getElementById("shareWaLink").href = `https://wa.me/?text=${shareText}`;
+    document.getElementById("shareXLink").href = `https://twitter.com/intent/tweet?text=${encodeURIComponent(YCA_CONFIG.defaultGreeting)}&url=${encodeURIComponent(YCA_CONFIG.shareUrl)}`;
+    document.getElementById("shareFbLink").href = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(YCA_CONFIG.shareUrl)}&quote=${encodeURIComponent(YCA_CONFIG.defaultGreeting)}`;
+    document.getElementById("shareLiLink").href = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(YCA_CONFIG.shareUrl)}`;
+    document.getElementById("shareTgLink").href = `https://t.me/share/url?url=${encodeURIComponent(YCA_CONFIG.shareUrl)}&text=${encodeURIComponent(YCA_CONFIG.defaultGreeting)}`;
+
+    if (navigator.share) {
+      nativeShareBtn.style.display = "inline-flex";
+      nativeShareBtn.onclick = async () => {
         try {
           await navigator.share({
-            title: "A Secure Christmas, A Brighter Tomorrow — Yazz Communication Academy",
+            title: "A Secure Christmas, A Brighter Tomorrow — Yazz Communication Academy Ltd.",
             text: YCA_CONFIG.defaultGreeting,
-            url: window.location.href
+            url: YCA_CONFIG.shareUrl
           });
-          return;
         } catch (_) {}
+      };
+    }
+
+    function openShareModal() {
+      shareModal.classList.add("open");
+    }
+    function closeShareModal() {
+      shareModal.classList.remove("open");
+    }
+
+    document.getElementById("shareBtn").onclick = () => {
+      window.triggerFestiveBurst();
+      openShareModal();
+    };
+    document.getElementById("closeShareModalBtn").onclick = closeShareModal;
+    shareModal.addEventListener("click", (e) => {
+      if (e.target === shareModal) closeShareModal();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && shareModal.classList.contains("open")) closeShareModal();
+    });
+
+    document.getElementById("copyShareBtn").onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(fullShareMessage);
+      } catch (_) {
+        const ta = document.createElement("textarea");
+        ta.value = fullShareMessage;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); } catch (__) {}
+        document.body.removeChild(ta);
       }
-      window.open(`https://wa.me/?text=${shareText}`, "_blank", "noopener");
+      showToast("Share message copied!");
     };
 
     // High-DPI Certificate Canvas with Embedded Official YCA Logo + Floral Corner Blooms

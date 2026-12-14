@@ -33,7 +33,8 @@ jobs:
           cp exports/mp4/Yazz_Communication_Academy_Christmas_2026_A_Secure_Christmas_A_Brighter_Tomorrow.mp4 \
              exports/mp4/Yazz_Communication_Academy_Christmas_2026_9x16_Vertical.mp4 _site/exports/mp4/
           cp exports/thumbnails/YCA_Christmas_2026_cinematic_thumbnail.jpg \
-             exports/thumbnails/YCA_Christmas_2026_vertical_thumbnail_9x16.jpg _site/exports/thumbnails/
+             exports/thumbnails/YCA_Christmas_2026_vertical_thumbnail_9x16.jpg \
+             exports/thumbnails/YCA_Christmas_2026_header_preview.jpg _site/exports/thumbnails/
           cp assets/fonts/Cinzel-600.ttf \
              assets/fonts/Cinzel-700.ttf \
              assets/fonts/CormorantGaramond-400-Italic.ttf \
